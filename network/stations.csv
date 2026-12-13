@@ -1,0 +1,77 @@
+station_id,name_en,name_ar,mode,lines,status,opened,former_names,lat,lon,gtfs_stop_ids,name_ar_source
+airport-terminal-3,Airport Terminal 3,,metro,red,open,2009-09-09,,25.24516,55.359393,13001 13002,
+al-rigga,Al Rigga,الرقة,metro,red,open,2009-09-09,,25.263194,55.324156,13401 13402,https://www.mediaoffice.ae/ar/news/2026/february/15-02/rta-records-802-riders-in-dubai-2025
+burjuman,BurJuman,برجمان,metro,green;red,open,2009-09-09,Khalid Bin Al Waleed,25.254986,55.304256,13601 13602 17501 17502,https://www.mediaoffice.ae/ar/news/2026/february/15-02/rta-records-802-riders-in-dubai-2025
+centrepoint,Centrepoint,سنتر بوينت,metro,red,open,2009-09-09,Al Rashidiya,25.230116,55.39154,12801 12802,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+city-centre-deira,City Centre Deira,,metro,red,open,2009-09-09,,25.254258,55.330291,13301 13302,
+financial-centre,Financial Centre,,metro,red,open,2009-09-09,,25.210956,55.275493,14101 14102,
+mall-of-the-emirates,Mall of the Emirates,مول الإمارات,metro,red,open,2009-09-09,,25.120499,55.199369,14901 14902,https://www.mediaoffice.ae/ar/news/2026/february/15-02/rta-records-802-riders-in-dubai-2025
+max,Max,ماكس فاشون,metro,red,open,2009-09-09,Al Jafiliya,25.232984,55.291774,13801 13802,https://www.mediaoffice.ae/ar/news/2021/august/04-08/rta-grants-landmark-group-naming-rights-of-two-metro-stations
+national-paints,National Paints,دهانات ناشونال,metro,red,open,2009-09-09,Nakheel Harbour & Tower; Jabal Ali / Jebel Ali,25.057602,55.127103,15501 15502 15503 15504,https://www.mediaoffice.ae/ar/news/2025/june/26-06/rta-grants-naming-rights-of-metro-station-to-national-paints-for-the-next-10-years
+union,Union,الاتحاد,metro,green;red,open,2009-09-09,,25.266211,55.313764,13501 13502 16901 16902,https://www.mediaoffice.ae/ar/news/2026/february/15-02/rta-records-802-riders-in-dubai-2025
+burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,برج خليفة / دبي مول,metro,red,open,2010-01-04,,25.201349,55.26941,14201 14202,https://www.mediaoffice.ae/ar/news/2026/february/15-02/rta-records-802-riders-in-dubai-2025
+adcb,ADCB,,metro,red,open,2010-04-30,Al Karama,25.244761,55.298281,13701 13702,
+airport-terminal-1,Airport Terminal 1,,metro,red,open,2010-04-30,,25.248285,55.352644,13101 13102,
+dubai-internet-city,Dubai Internet City,,metro,red,open,2010-04-30,,25.101828,55.173662,15101 15102,
+emirates,Emirates,,metro,red,open,2010-04-30,,25.241124,55.365665,12901 12902,
+emirates-towers,Emirates Towers,,metro,red,open,2010-04-30,,25.217178,55.279792,14001 14002,
+ibn-battuta,Ibn Battuta,,metro,red,open,2010-04-30,,25.046572,55.117329,15601 15602,
+sobha-realty,Sobha Realty,شوبا العقارية,metro,red,open,2010-04-30,Dubai Marina; DAMAC Properties,25.08029,55.148047,15301 15302,https://www.mediaoffice.ae/ar/news/2021/august/09-08/rta-grants-sobha-realty-a-metro-station-naming-right
+al-garhoud,Al Garhoud,,metro,red,open,2010-05-15,GGICO,25.249473,55.339944,13201 13202,
+garmin,GARMIN,جارمن,metro,red,open,2010-05-15,Noor Islamic Bank; Noor Bank; Al Safa; ONPASSIVE,25.155246,55.228303,14601 14602,https://www.mediaoffice.ae/ar/news/2026/september/07-09/rta-grants-garmin-10-year-naming-rights-for-onpassive-metro-station
+world-trade-centre,World Trade Centre,,metro,red,open,2010-05-15,,25.225489,55.285489,13901 13902,
+al-fardan-exchange,Al Fardan Exchange,الفردان للصرافة,metro,red,open,2010-10-15,Nakheel; Al Khail,25.088833,55.157952,15201 15202,https://www.mediaoffice.ae/ar/news/2025/march/18-02/rta-grants-naming-rights-to-al-fardan-exchange-of-al-khail-metro-station
+business-bay,Business Bay,الخليج التجاري,metro,red,open,2010-10-15,,25.191356,55.260437,14301 14302,https://www.mediaoffice.ae/ar/news/2023/february/26-02/rta
+dmcc,DMCC,,metro,red,open,2010-10-15,Jumeirah Lakes Towers,25.071278,55.139096,15401 15402,
+equiti,Equiti,,metro,red,open,2010-10-15,Umm Al Sheif; First Abu Dhabi Bank,25.126469,55.207479,14801 14802,
+insurancemarket,InsuranceMarket,سوق التأمين,metro,red,open,2010-10-15,Sharaf DG; Mashreq,25.114533,55.190516,15001 15002,https://www.mediaoffice.ae/ar/news/2024/september/05-09/rta-awarded-insurancemarketae-naming-rights-of-mashreq-station-for-10-years
+life-pharmacy,Life Pharmacy,صيدلية لايف,metro,red,open,2011-03-11,Jebel Ali; UAE Exchange,24.977228,55.090897,15901 15902,https://www.mediaoffice.ae/ar/news/2025/may/05-05/rta-grants-naming-rights-of-metro-station-to-life-pharmacy-under-a-10-year-agreement
+abu-baker-al-siddique,Abu Baker Al Siddique,,metro,green,open,2011-09-09,,25.270886,55.332847,16701 16702,
+abu-hail,Abu Hail,,metro,green,open,2011-09-09,,25.275317,55.346379,16601 16602,
+al-ghubaiba,Al Ghubaiba,الغبيبة,metro,green,open,2011-09-09,,25.26535,55.289172,17301 17302,https://www.mediaoffice.ae/ar/news/2023/february/26-02/rta
+al-nahda,Al Nahda,,metro,green,open,2011-09-09,,25.273273,55.369471,16301 16302,
+al-qiyadah,Al Qiyadah,,metro,green,open,2011-09-09,,25.277885,55.352927,16501 16502,
+al-qusais,Al Qusais,,metro,green,open,2011-09-09,,25.262566,55.387674,16101 16102,
+al-ras,Al Ras,,metro,green,open,2011-09-09,,25.268723,55.293836,17201 17202,
+baniyas-square,Baniyas Square,بني ياس,metro,green,open,2011-09-09,,25.268924,55.307452,17001 17002,https://www.mediaoffice.ae/ar/news/2026/february/15-02/rta-records-802-riders-in-dubai-2025
+dubai-airport-free-zone,Dubai Airport Free Zone,,metro,green,open,2011-09-09,,25.269878,55.375218,16201 16202,
+dubai-healthcare-city,Dubai Healthcare City,,metro,green,open,2011-09-09,,25.230895,55.322764,17701 17702,
+e-and,e&,,metro,green,open,2011-09-09,Etisalat; Etisalat by e&,25.254842,55.400992,16001 16002,
+gold-souq,Gold Souq,سوق الذهب,metro,green,open,2011-09-09,Palm Deira,25.275978,55.301553,17101 17102,https://www.mediaoffice.ae/ar/news/2020/may/18-05/rta-signs-metro-station-naming-rights-agreement-with-mashreq-bank
+oud-metha,Oud Metha,,metro,green,open,2011-09-09,,25.244051,55.315825,17601 17602,
+salah-al-din,Salah Al Din,صلاح الدين,metro,green,open,2011-09-09,,25.270393,55.321053,16801 16802,https://www.mediaoffice.ae/ar/news/2023/february/26-02/rta
+sharaf-dg,Sharaf DG,شرف دي جي,metro,green,open,2011-09-09,Al Fahidi,25.258446,55.297374,17401 17402,https://www.mediaoffice.ae/ar/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations
+stadium,Stadium,الاستاد,metro,green,open,2011-09-09,,25.277716,55.361783,16401 16402,https://www.mediaoffice.ae/ar/news/2026/february/15-02/rta-records-802-riders-in-dubai-2025
+danube,Danube,,metro,red,open,2012-12-12,,25.000919,55.095596,15801 15802,
+energy,Energy,,metro,red,open,2013-09-30,,25.026132,55.101155,15701 15702,
+al-jadaf,Al Jadaf,,metro,green,open,2014-03-01,,25.22514,55.333428,17801 17802,
+creek,Creek,الخور,metro,green,open,2014-03-01,,25.218961,55.338915,17901 17902,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+tram-al-sufouh,Al Sufouh,الصفوح,tram,tram,open,2014-11-11,,25.107988,55.164915,22401 22402,https://www.mediaoffice.ae/ar/news/2024/november/11-11/dubai-tram-marks
+tram-dubai-marina,Dubai Marina,,tram,tram,open,2014-11-11,,25.081142,55.147312,21801 21802,
+tram-dubai-marina-mall,Dubai Marina Mall,,tram,tram,open,2014-11-11,,25.076329,55.142032,21701,
+tram-jbr-1,Jumeirah Beach Residence 1,,tram,tram,open,2014-11-11,,25.079727,55.13822,21401,
+tram-jbr-2,Jumeirah Beach Residence 2,,tram,tram,open,2014-11-11,,25.073707,55.132253,21501,
+tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,أبراج بحيرات جميرا,tram,tram,open,2014-11-11,,25.071895,55.138089,21601 21602,https://www.mediaoffice.ae/ar/news/2024/november/11-11/dubai-tram-marks
+tram-knowledge-village,Knowledge Village,,tram,tram,open,2014-11-11,,25.104238,55.161485,22301 22302,
+tram-marina-towers,Marina Towers,,tram,tram,open,2014-11-11,,25.086761,55.149946,21901 21902,
+tram-media-city,Media City,,tram,tram,open,2014-11-11,,25.094635,55.151966,22101 22102,
+tram-mina-seyahi,Mina Seyahi,,tram,tram,open,2014-11-11,,25.091083,55.148556,22001 22002,
+tram-palm-jumeirah,Palm Jumeirah,,tram,tram,open,2014-11-11,,25.098318,55.155713,22201 22202,
+al-furjan,Al Furjan,الفرجان,metro,red,open,2021-01-01,,25.030414,55.152194,18301 18302,https://www.mediaoffice.ae/ar/news/2020/december/19-12/dubai-metro-route-2020-to-start
+discovery-gardens,Discovery Gardens,ديسكفري جاردنز,metro,red,open,2021-01-01,,25.035209,55.14536,18201 18202,https://www.mediaoffice.ae/ar/news/2020/december/19-12/dubai-metro-route-2020-to-start
+the-gardens,The Gardens,الحدائق,metro,red,open,2021-01-01,,25.043523,55.135176,18101 18102,https://www.mediaoffice.ae/ar/news/2020/december/19-12/dubai-metro-route-2020-to-start
+dubai-investment-park,Dubai Investment Park,مجمع دبي للاستثمار,metro,red,open,2021-06-01,,25.005553,55.155698,18501 18502,https://www.mediaoffice.ae/ar/news/2021/may/22-05/al-tayer-dubai-investment-park-expo-stations-on-route-2020-to-open-on-june-1st
+expo-2020,EXPO 2020,إكسبو 2020,metro,red,open,2021-06-01,,24.963531,55.146054,18701 18702,https://www.mediaoffice.ae/ar/news/2021/may/22-05/al-tayer-dubai-investment-park-expo-stations-on-route-2020-to-open-on-june-1st
+jumeirah-golf-estates,Jumeirah Golf Estates,عقارات جميرا للجولف,metro,red,open,2021-09-01,,25.017758,55.163294,18401 18402,https://www.mediaoffice.ae/ar/news/2021/august/30-08/rta-opens-jumeirah-golf-estates-metro-station-on-sept-1st
+blue-creek,Creek (interchange with the Green Line),الخور,metro,blue,planned,,,25.219,55.339,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-dubai-festival-city,Dubai Festival City,دبي فستيفال سيتي,metro,blue,planned,,,25.222,55.352,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-dubai-creek-harbour,Dubai Creek Harbour (Emaar Properties station),مرسى خور دبي (إعمار العقارية),metro,blue,planned,,,25.197,55.36,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-ras-al-khor,Ras Al Khor Industrial,راس الخور,metro,blue,planned,,,25.176,55.363,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-international-city-1,International City 1 (interchange of the two routes),المدينة العالمية (1),metro,blue,planned,,,25.171,55.408,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-international-city-2,International City 2 (Al Warsan),المدينة العالمية (2),metro,blue,planned,,,25.154,55.408,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-international-city-3,International City 3,المدينة العالمية (3),metro,blue,planned,,,,,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-dubai-silicon-oasis,Dubai Silicon Oasis,واحة دبي للسيلكون,metro,blue,planned,,,25.122,55.387,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-academic-city,Academic City,المدينة الأكاديمية,metro,blue,planned,,,25.113,55.408,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-centrepoint,Centrepoint (interchange with the Red Line),سنتر بوينت,metro,blue,planned,,,25.23,55.392,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-mirdif,Mirdif,مردف,metro,blue,planned,,,25.216,55.408,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
+blue-al-warqa,Al Warqa,الورقاء,metro,blue,planned,,,25.192,55.409,,https://www.mediaoffice.ae/ar/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line

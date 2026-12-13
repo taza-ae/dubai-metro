@@ -1,0 +1,94 @@
+# How the ridership files were cleaned
+
+## The source
+
+Two files of the Roads and Transport Authority (RTA), published on the Dubai Data portal (https://data.dubai/) under the
+Dubai Open Data Licence:
+
+| File | As downloaded | Rows | Columns |
+|---|---|---:|---|
+| `metro_passengers_trips_by_station_monthly` | export of 28 Sep 2026 | 33,988 | metro_station, month, trips, year, load_timestamp |
+| `tram_passengers_trips_by_station_monthly` | export of 22 Nov 2026 | 9,124 | month, tram_station, trips, year, load_timestamp |
+
+`load_timestamp` is the time the portal loaded a batch of rows. The files keep every batch ever loaded, so one month can
+appear many times. The script that does the cleaning is [`tools/build_ridership.py`](../tools/build_ridership.py).
+
+## Two eras in the files
+
+**January 2018 to April 2024: one batch per month.** Each batch holds one row per station with the month's total. Problems:
+
+- **Exact copies.** A batch was sometimes loaded two or three times; July 2021, December 2021, January 2024 and February 2024 appear twice or three times with identical figures. August 2023 was loaded twice, the second time in December 2023. Copies are dropped.
+- **Two different versions of a month.** December 2023 was loaded twice in one batch with different figures. The two network totals were 23.1 million and 17.5 million trips. The fuller version is kept.
+- **A repeated row.** April 2024 has Abu Hail twice with the same figure. It is kept once.
+- **Missing months.** There is no metro batch for September, October or November 2023, and none for several tram months (see the table at the end).
+
+**May 2024 onwards: one batch per day.** From the batch loaded on 12 June 2024, each batch is one day's trips at every station, still labelled only with year and month. A normal day is 0.6 to 1.3 million metro trips, against 25 to 35 million for a full month. Problems:
+
+- **Days loaded more than once.** Some days were loaded twice or more. The February 2026 batch, loaded on 26 March 2026, holds the same day 22 times. A day whose station-by-station figures are identical to a day already kept for that month is dropped as a copy.
+- **Partial days.** Some batches stopped part-way. Of the 23 metro batches dropped as partial, 21 hold 5–11% of a normal day, one holds 41% and one a single station. Weekends and holidays fall to 60–75% of a normal day, never below that, so any batch under **half of the month's median day** is dropped as partial. A batch that lacks some stations is dropped too.
+- **Missing days.** Most months have 24–30 good days. Others have very few: May 2024 has 7, October 2024 has 4, and March to August 2026 have one each. The source holds nothing for those other days.
+
+For each month of this era, the cleaned table gives:
+
+- `trips_per_day`: the average over the good days, for each station;
+- `days_observed`: how many good days there were;
+- `trips`: `trips_per_day` × the days in the month, only when 15 or more days were observed (`method = scaled_from_days`, `quality = estimated`). With fewer days, `trips` is empty and `quality = too_few_days`.
+
+The day of a batch cannot be known for sure from the file: a batch loaded on the evening of the 3rd usually holds the 2nd, but not always. That is why no daily table is published.
+
+Every batch, with the decision taken on it, is listed in [`loads_audit.csv`](loads_audit.csv):
+
+| | Metro | Tram |
+|---|---:|---:|
+| Batches in the source file | 617 | 853 |
+| Kept | 591 | 743 |
+| Dropped: exact copy | 31 | 11 |
+| Dropped: partial load | 23 | 99 |
+| Dropped: smaller second version / repeated row | 2 | 2 |
+
+(The counts are of station-sets: one batch can hold several.)
+
+## Months that look wrong in the source
+
+**Metro, October 2020 to April 2021.** The monthly totals are 0.5–2.8 million trips. September 2020 had 9.1 million and May 2021 had 14.4 million, while the metro ran normally in between. RTA's published total for 2020 is 113.6 million; the station file adds up to 86.8 million. These seven months are kept as published but flagged `quality = implausible_in_source`.
+
+**Tram, from October 2020.** The tram figures drop from about 300 thousand a month to a few thousand and stay there, for example 432 thousand for all of 2021 against RTA's published 5.34 million. Every tram month from October 2020 is flagged `implausible_in_source`. For 2018 and 2019 the tram figures add up to RTA's published totals.
+
+## The station files against RTA's published totals
+
+RTA publishes the year's metro and tram ridership each spring. The sum of the station files, for years where all 12 months are usable:
+
+| Year | Mode | RTA published | Sum of station files | Ratio |
+|---|---|---:|---:|---:|
+| 2018 | metro | 204.4 million | 204.4 million | 1.000 |
+| 2019 | metro | 203.0 million | 203.0 million | 1.000 |
+| 2022 | metro | 225.1 million | 294.9 million | 1.310 |
+| 2025 | metro | 294.7 million | 386.0 million | 1.310 |
+| 2018 | tram | 6.40 million | 6.39 million | 0.999 |
+| 2019 | tram | 6.51 million | 6.51 million | 0.999 |
+
+So until 2019 the station files are on the same basis as RTA's published ridership. From 2022 (and probably from May 2021) their sum is 31% higher. The gap is not the same at every station: in 2025, BurJuman is 24.1 million here against 17.8 million in RTA's release, and Al Rigga 16.3 against 13.8 million.
+
+The portal does not document the change. It may count interchanges, entries and exits, or card taps differently from the published figure, but this is a guess and is not used anywhere in the files. What follows:
+
+- **Within the files**, stations and months are on one basis from mid-2021 onwards, so comparisons over time and between stations hold.
+- **Across the break**, and against RTA's press figures, they do not. For network totals quote RTA's figures, listed with their sources in [`rta_published_totals.csv`](rta_published_totals.csv).
+
+## Station names
+
+The portal keeps its own fixed names, mostly the names stations had around 2018: "Rashidiya", "GGICO", "Noor Bank", "UAE Exchange", "Al Fahidi"…
+Each is mapped to today's station in `station_id`, and the name as written in the file is kept in `name_in_source`.
+
+Two mappings need care:
+
+- **Sharaf DG.** The name "Sharaf DG Metro Station" in 2018–2020 is the **Red Line** station now called InsuranceMarket. The Green Line station now called Sharaf DG appears in the file as "Al Fahidi".
+- **Several names in one month.** Where a station appears under two names in the same month, for example "Palm Deira" and "Gold Souq" in 2020, the rows are added together.
+
+Nakheel Harbour & Tower (now National Paints) has no rows in 2019, nor in most of 2018 and 2020. Union and BurJuman have one row each: the source does not split them by line.
+
+## Months with no figures
+
+| Mode | Months missing from the source |
+|---|---|
+| Metro | 2023-09, 2023-10, 2023-11 |
+| Tram | 2022-05, 2022-08, 2022-10, 2023-02, 2023-05, 2023-09, 2023-10, 2023-11, 2024-01, 2024-02 |

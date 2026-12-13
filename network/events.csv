@@ -1,0 +1,102 @@
+date,event,line,station_id,name_before,name_after,source,confidence
+2009-09-09,station opened,red,airport-terminal-3,,Airport Terminal 3,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2009-09-09,station opened,red,al-rigga,,Al Rigga,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2009-09-09,station opened,red,burjuman,,Khalid Bin Al Waleed,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2009-09-09,station opened,red,centrepoint,,Al Rashidiya,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2009-09-09,station opened,red,city-centre-deira,,Deira City Centre,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2009-09-09,station opened,red,financial-centre,,Financial Centre,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2009-09-09,station opened,red,mall-of-the-emirates,,Mall of the Emirates,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2009-09-09,station opened,red,max,,Al Jafiliya,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2009-09-09,station opened,red,national-paints,,Nakheel Harbour & Tower,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2009-09-09,station opened,red,union,,Union,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high
+2010-01-04,station opened,red,burj-khalifa-dubai-mall,,Burj Khalifa/Dubai Mall,https://www.zawya.com/en/press-release/rta-opens-burj-dubai-metro-station-on-monday-deploys-11-feeder-buses-bvadcmh4,high
+2010-04-30,station opened,red,adcb,,Al Karama,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high
+2010-04-30,station opened,red,airport-terminal-1,,Airport Terminal 1,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high
+2010-04-30,station opened,red,dubai-internet-city,,Dubai Internet City,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high
+2010-04-30,station opened,red,emirates,,Emirates,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high
+2010-04-30,station opened,red,emirates-towers,,Emirates Towers,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high
+2010-04-30,station opened,red,ibn-battuta,,Ibn Battuta,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high
+2010-04-30,station opened,red,sobha-realty,,Dubai Marina,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high
+2010-05-15,station opened,red,al-garhoud,,GGICO,https://www.khaleejtimes.com/uae/three-more-metro-stations-open-today,high
+2010-05-15,station opened,red,garmin,,Noor Islamic Bank,https://www.khaleejtimes.com/uae/three-more-metro-stations-open-today,high
+2010-05-15,station opened,red,world-trade-centre,,World Trade Centre,https://www.khaleejtimes.com/uae/three-more-metro-stations-open-today,high
+2010-10-15,station opened,red,al-fardan-exchange,,Nakheel,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high
+2010-10-15,station opened,red,business-bay,,Business Bay,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high
+2010-10-15,station opened,red,dmcc,,Jumeirah Lakes Towers,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high
+2010-10-15,station opened,red,equiti,,First Gulf Bank,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high
+2010-10-15,station opened,red,insurancemarket,,Sharaf DG,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high
+2011-03-11,station opened,red,life-pharmacy,,Jebel Ali,https://gulfnews.com/uae/transport/jebel-ali-station-on-red-line-of-dubai-metro-opens-1.774907,high
+2011-09-09,station opened,green,abu-baker-al-siddique,,Abu Baker Al Siddique,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,abu-hail,,Abu Hail,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,al-ghubaiba,,Al Ghubaiba,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,al-nahda,,Al Nahda,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,al-qiyadah,,Al Qiyadah,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,al-qusais,,Al Qusais,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,al-ras,,Al Ras,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,baniyas-square,,Baniyas Square,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,burjuman,,Khalid Bin Al Waleed,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,dubai-airport-free-zone,,Dubai Airport Free Zone,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,dubai-healthcare-city,,Dubai Healthcare City,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,e-and,,Etisalat,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,gold-souq,,Palm Deira,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,oud-metha,,Oud Metha,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,medium
+2011-09-09,station opened,green,salah-al-din,,Salah Al Din,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,sharaf-dg,,Al Fahidi,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2011-09-09,station opened,green,stadium,,Stadium,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,medium
+2011-09-09,station opened,green,union,,Union,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high
+2012-12-12,station renamed,green;red,burjuman,Khalid Bin Al Waleed,BurJuman,https://www.zawya.com/en/press-release/burjuman-gets-on-the-dubai-metro-so4uz5ms,high
+2012-12-12,station opened,red,danube,,Danube,https://gulfnews.com/uae/transport/metro-to-add-red-line-station-on-121212-1.1116042,high
+2013-09-30,station opened,red,energy,,Energy,https://gulfnews.com/uae/transport/new-station-to-open-on-dubai-metro-red-line-1.1234208,high
+2014-01,station renamed,red,garmin,Noor Islamic Bank,Noor Bank,https://gulfnews.com/business/banking/noor-islamic-bank-changes-name-1.1274852,medium
+2014-03-01,station opened,green,al-jadaf,,Al Jadaf,https://www.emirates247.com/news/emirates/2-new-dubai-metro-stations-on-green-line-open-2014-03-01-1.539916,high
+2014-03-01,station opened,green,creek,,Creek,https://www.emirates247.com/news/emirates/2-new-dubai-metro-stations-on-green-line-open-2014-03-01-1.539916,high
+2014-09-15,station renamed,red,adcb,Al Karama,ADCB,https://www.khaleejtimes.com/uae/transport/karama-metro-station-is-now-named-adcb,high
+2014-09,station renamed,red,sobha-realty,Dubai Marina,DAMAC Properties,https://gulfnews.com/uae/transport/dubai-marina-station-is-now-damac-1.1386365,high
+2014-11-11,line opened,tram,,,Dubai Tram,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-al-sufouh,,Al Sufouh,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-dubai-marina,,Dubai Marina,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-dubai-marina-mall,,Dubai Marina Mall,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-jbr-1,,Jumeirah Beach Residence 1,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-jbr-2,,Jumeirah Beach Residence 2,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-jumeirah-lakes-towers,,Jumeirah Lakes Towers,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-knowledge-village,,Knowledge Village,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-marina-towers,,Marina Towers,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-media-city,,Media City,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-mina-seyahi,,Mina Al Seyahi,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2014-11-11,station opened,tram,tram-palm-jumeirah,,Palm Jumeirah,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high
+2015-06-28,station renamed,red,life-pharmacy,Jebel Ali,UAE Exchange,https://gulfnews.com/uae/transport/jebel-ali-station-renamed-uae-exchange-1.1542236,high
+2018-09-01,station renamed,red,dmcc,Jumeirah Lakes Towers,DMCC,https://gulfnews.com/uae/transport/jlt-station-to-be-renamed-dmcc-from-september-1-1.2265157,high
+2020-05-18,station renamed,green,gold-souq,Palm Deira,Gold Souq,https://www.mediaoffice.ae/en/news/2020/may/18-05/rta-signs-metro-station-naming-rights-agreement-with-mashreq-bank,high
+2020-05-18,station renamed,red,insurancemarket,Sharaf DG,Mashreq,https://www.mediaoffice.ae/en/news/2020/may/18-05/rta-signs-metro-station-naming-rights-agreement-with-mashreq-bank,high
+2020-05-18,station renamed,red,national-paints,Nakheel Harbour & Tower,Jabal Ali / Jebel Ali,https://www.mediaoffice.ae/en/news/2020/may/18-05/rta-signs-metro-station-naming-rights-agreement-with-mashreq-bank,high
+2020-11-25,station renamed,green,sharaf-dg,Al Fahidi,Sharaf DG,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high
+2020-11-25,station renamed,red,al-fardan-exchange,Nakheel,Al Khail,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high
+2020-11-25,station renamed,red,equiti,First Gulf Bank,Umm Al Sheif,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high
+2020-11-25,station renamed,red,garmin,Noor Bank,Al Safa,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high
+2020-11-25,station renamed,red,sobha-realty,DAMAC Properties,Dubai Marina,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high
+2021-01-01,station opened,red,al-furjan,,Al Furjan,https://www.mediaoffice.ae/en/news/2020/december/19-12/dubai-metro-route-2020-to-start,high
+2021-01-01,station opened,red,discovery-gardens,,Discovery Gardens,https://www.mediaoffice.ae/en/news/2020/december/19-12/dubai-metro-route-2020-to-start,high
+2021-01-01,station opened,red,the-gardens,,The Gardens,https://www.mediaoffice.ae/en/news/2020/december/19-12/dubai-metro-route-2020-to-start,high
+2021-06-01,station opened,red,dubai-investment-park,,Dubai Investment Park,https://www.mediaoffice.ae/en/news/2021/may/22-05/al-tayer-dubai-investment-park-expo-stations-on-route-2020-to-open-on-june-1st,high
+2021-06-01,station opened,red,expo-2020,,EXPO 2020,https://www.mediaoffice.ae/en/news/2021/may/22-05/al-tayer-dubai-investment-park-expo-stations-on-route-2020-to-open-on-june-1st,high
+2021-08-09,station renamed,red,sobha-realty,Dubai Marina,Sobha Realty,https://www.mediaoffice.ae/en/news/2021/august/09-08/rta-grants-sobha-realty-a-metro-station-naming-right,high
+2021-08,station renamed,red,centrepoint,Al Rashidiya,Centrepoint,https://www.mediaoffice.ae/en/news/2021/august/04-08/rta-grants-landmark-group-naming-rights-of-two-metro-stations,high
+2021-08,station renamed,red,max,Al Jafiliya,Max Fashion / Max,https://www.mediaoffice.ae/en/news/2021/august/04-08/rta-grants-landmark-group-naming-rights-of-two-metro-stations,high
+2021-09-01,station opened,red,jumeirah-golf-estates,,Jumeirah Golf Estates,https://www.mediaoffice.ae/en/news/2021/august/30-08/rta-opens-jumeirah-golf-estates-metro-station-on-sept-1st,high
+2022-04-18,station renamed,red,equiti,Umm Al Sheif,Equiti,https://www.mediaoffice.ae/en/news/2022/april/18-04/rta-grants-equiti-group-naming-right,high
+2023-01-11,station renamed,red,garmin,Al Safa,ONPASSIVE,https://www.mediaoffice.ae/en/news/2023/january/11-01/rta-grants-onpassive,high
+2023-02-05,station renamed,green,e-and,Etisalat,Etisalat by e&,https://www.khaleejtimes.com/uae/dubai-metro-stations-names-full-list,low
+2023-11-24,Blue Line: announced and approved,blue,,,,https://www.arabianbusiness.com/industries/transport/dubai-metro-sheikh-mohammed-announces-5bn-blue-line-with-first-train-over-creek,high
+2024-09-05,station renamed,red,insurancemarket,Mashreq,InsuranceMarket,https://www.mediaoffice.ae/en/news/2024/september/05-09/rta-awarded-insurancemarketae-naming-rights-of-mashreq-station-for-10-years,high
+2024-09,station renamed,green,e-and,Etisalat by e&,e&,https://en.wikipedia.org/wiki/E%26_(Dubai_Metro),low
+2024-12-19,"Blue Line: contract awarded (MAPA, LIMAK, CRRC)",blue,,,,https://www.mediaoffice.ae/en/news/2024/december/19-12/rta-awards-dubai-metro-blue-line-contract,high
+2025-03-18,station renamed,red,al-fardan-exchange,Al Khail,Al Fardan Exchange,https://www.mediaoffice.ae/en/news/2025/march/18-02/rta-grants-naming-rights-to-al-fardan-exchange-of-al-khail-metro-station,high
+2025-04-14,station renamed,red,al-garhoud,GGICO,Al Garhoud,https://gulfnews.com/uae/dubai-rta-announces-renaming-of-ggico-metro-station-1.500091092,high
+2025-05-05,station renamed,red,life-pharmacy,UAE Exchange,Life Pharmacy,https://www.mediaoffice.ae/en/news/2025/may/05-05/rta-grants-naming-rights-of-metro-station-to-life-pharmacy-under-a-10-year-agreement,high
+2025-06-09,Blue Line: foundation stone laid,blue,,,,https://www.mediaoffice.ae/en/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line,high
+2025-06-26,station renamed,red,national-paints,Jabal Ali / Jebel Ali,National Paints,https://www.mediaoffice.ae/en/news/2025/june/26-06/rta-grants-naming-rights-of-metro-station-to-national-paints-for-the-next-10-years,high
+2025-11-09,Blue Line: 10% complete,blue,,,,https://www.thenationalnews.com/news/uae/2025/11/09/dubai-metro-blue-line-10-complete-rta-says,high
+2026-05-03,Blue Line: 20% complete,blue,,,,https://www.mediaoffice.ae/en/news/2026/may/03-05/mohammed-bin-rashid-inaugurates-tunneling-works-for-the-dubai-metro-blue-line-tunnels,high
+2026-09-07,station renamed,red,garmin,ONPASSIVE,GARMIN,https://www.mediaoffice.ae/en/news/2026/september/07-09/rta-grants-garmin-10-year-naming-rights-for-onpassive-metro-station,high
+2026-11-22,Blue Line: 30% complete,blue,,,,https://www.gulftoday.ae/news/2026/11/22/dubai-metro-blue-line-project-is-30-complete-and-to-be-operational-on-sep9-2029,high
+2029-09-09,Blue Line: planned opening,blue,,,,https://www.mediaoffice.ae/en/news/2024/december/19-12/rta-awards-dubai-metro-blue-line-contract,planned

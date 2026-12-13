@@ -1,0 +1,11 @@
+dubai-metro
+Copyright 2026 Taza (https://taza.ae)
+
+Credit line: Source: Taza (https://taza.ae), dubai-metro
+
+Ridership figures, station positions, GTFS stop ids and line shapes are derived from open data of the
+Roads and Transport Authority (RTA), Dubai Data portal (https://data.dubai/), under the Dubai Open Data Licence.
+RTA has not reviewed or endorsed this work.
+
+Taza's work in this repository is under CC BY 4.0; the scripts in tools/ are under the MIT licence.
+Maps in img/ contain coastline and water from (c) OpenStreetMap contributors.

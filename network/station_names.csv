@@ -1,0 +1,101 @@
+station_id,name,kind,valid_from,valid_to,source,confidence,note
+airport-terminal-3,Airport Terminal 3,name in service,2009-09-09,,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,
+al-rigga,Al Rigga,name in service,2009-09-09,,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,
+burjuman,BurJuman,"planned name, never used in service",,2009-08,https://gulfnews.com/uae/transport/names-of-two-key-metro-stations-changed-1.537015,medium,planned name; changed to Khalid Bin Al Waleed a couple of weeks before opening because the mall did not buy naming rights
+burjuman,Khalid Bin Al Waleed,name in service,2009-09-09,2012-12-12,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,
+burjuman,BurJuman,name in service,2012-12-12,,https://www.zawya.com/en/press-release/burjuman-gets-on-the-dubai-metro-so4uz5ms,high,deal announced 12 Nov 2012 (https://www.zawya.com/en/press-release/burjuman-danube-join-dubai-metro-stations-naming-rights-project-rta-ij8z138x); official renaming ceremony 12 Dec 2012. Khaleej Times list says 13 Nov 2012
+burjuman,Khalid Bin Al Waleed,name in service,2011-09-09,2012-12-12,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+centrepoint,Al Rashidiya,name in service,2009-09-09,2021-08,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,opening-day name; also spelled Rashidiya
+centrepoint,Centrepoint,name in service,2021-08,,https://www.mediaoffice.ae/en/news/2021/august/04-08/rta-grants-landmark-group-naming-rights-of-two-metro-stations,high,Landmark Group naming rights announced 2021-08-04; month of switch-over
+city-centre-deira,Deira City Centre,name in service,2009-09-09,,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,"name used in 2009 opening list, RTA 2019 ridership release and the Aug 2021 RTA network map"
+city-centre-deira,City Centre Deira,name in service,,,,low,current GTFS spelling; no dated RTA announcement of the word-order change found
+financial-centre,Financial Centre,name in service,2009-09-09,,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,
+mall-of-the-emirates,Mall of the Emirates,name in service,2009-09-09,,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,
+max,Al Jafiliya,name in service,2009-09-09,2021-08,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,
+max,Max Fashion / Max,name in service,2021-08,,https://www.mediaoffice.ae/en/news/2021/august/04-08/rta-grants-landmark-group-naming-rights-of-two-metro-stations,high,announced 4 Aug 2021 as 'Max Fashion'; RTA map and GTFS label it 'max'
+national-paints,Nakheel Harbour & Tower,name in service,2009-09-09,2020-05-18,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,western terminus 2009-2011
+national-paints,Jabal Ali / Jebel Ali,name in service,2020-05-18,2025-06-26,https://www.mediaoffice.ae/en/news/2020/may/18-05/rta-signs-metro-station-naming-rights-agreement-with-mashreq-bank,high,renamed with Route 2020 works; sign change 18 May-2 Jun 2020
+national-paints,National Paints,name in service,2025-06-26,,https://www.mediaoffice.ae/en/news/2025/june/26-06/rta-grants-naming-rights-of-metro-station-to-national-paints-for-the-next-10-years,high,10-year deal announced 26 Jun 2025; signage Jul-Oct 2025 (secondary report)
+union,Union,name in service,2009-09-09,,https://www.railwaygazette.com/dubai-metro-opens/34370.article,high,listed as 'Union Square' in 2009 opening reports; RTA uses 'Union' since
+union,Union,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+burj-khalifa-dubai-mall,Burj Dubai,"planned name, never used in service",,2010-01-04,https://www.zawya.com/en/press-release/rta-opens-burj-dubai-metro-station-on-monday-deploys-11-feeder-buses-bvadcmh4,medium,RTA release of 30 Dec 2009 calls it 'Burj Dubai metro station'; tower renamed Burj Khalifa at its opening 4 Jan 2010
+burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,name in service,2010-01-04,,https://www.zawya.com/en/press-release/rta-opens-burj-dubai-metro-station-on-monday-deploys-11-feeder-buses-bvadcmh4,medium,
+adcb,Al Karama,name in service,2010-04-30,2014-09-15,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high,
+adcb,ADCB,name in service,2014-09-15,,https://www.khaleejtimes.com/uae/transport/karama-metro-station-is-now-named-adcb,high,also https://www.zawya.com/en/business/no-more-karama-station-on-dubai-metro-red-line-i2w1gdm7
+airport-terminal-1,Airport Terminal 1,name in service,2010-04-30,,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high,
+dubai-internet-city,Dubai Internet City,name in service,2010-04-30,,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high,
+emirates,Emirates,name in service,2010-04-30,,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high,
+emirates-towers,Emirates Towers,name in service,2010-04-30,,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high,
+ibn-battuta,Ibn Battuta,name in service,2010-04-30,,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high,
+sobha-realty,Dubai Marina,name in service,2010-04-30,2014-09,https://www.khaleejtimes.com/article/rta-opens-7-metro-stations-on-30-april,high,reported as 'Marina' in some 2010 reports
+sobha-realty,DAMAC Properties,name in service,2014-09,2020-11-25,https://gulfnews.com/uae/transport/dubai-marina-station-is-now-damac-1.1386365,high,RTA announcement 29 Sep 2014 (https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-announcements/Announcements%20Details/damac+properties+joins+metro+naming+rights)
+sobha-realty,Dubai Marina,name in service,2020-11-25,2021-08-09,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high,
+sobha-realty,Sobha Realty,name in service,2021-08-09,,https://www.mediaoffice.ae/en/news/2021/august/09-08/rta-grants-sobha-realty-a-metro-station-naming-right,high,
+al-garhoud,GGICO,name in service,2010-05-15,2025-04-14,https://www.khaleejtimes.com/uae/three-more-metro-stations-open-today,high,opened under the sponsor name GGICO
+al-garhoud,Al Garhoud,name in service,2025-04-14,,https://gulfnews.com/uae/dubai-rta-announces-renaming-of-ggico-metro-station-1.500091092,high,"RTA announced 11 Apr 2025, effective Mon 14 Apr 2025; named after the area, not a sponsor"
+garmin,Al Quoz,"planned name, never used in service",,2010-05-15,https://gulfnews.com/uae/transport/al-quoz-station-to-be-named-after-bank-1.626025,high,"naming rights to Noor Islamic Bank announced 13 May 2010, two days before opening"
+garmin,Noor Islamic Bank,name in service,2010-05-15,2014-01,https://www.khaleejtimes.com/uae/three-more-metro-stations-open-today,high,
+garmin,Noor Bank,name in service,2014-01,2020-11-25,https://gulfnews.com/business/banking/noor-islamic-bank-changes-name-1.1274852,medium,followed the bank's rebrand in Jan 2014; month precision
+garmin,Al Safa,name in service,2020-11-25,2023-01-11,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high,announced 24 Nov 2020; sign change 25 Nov 2020 to early Feb 2021
+garmin,ONPASSIVE,name in service,2023-01-11,2026-09-07,https://www.mediaoffice.ae/en/news/2023/january/11-01/rta-grants-onpassive,high,10-year deal; signage Jan-Mar 2023
+garmin,GARMIN,name in service,2026-09-07,,https://www.mediaoffice.ae/en/news/2026/september/07-09/rta-grants-garmin-10-year-naming-rights-for-onpassive-metro-station,high,10-year deal via AMIT Retail; signage/app/announcement changes Sep-end Nov 2026 (https://gulfnews.com/uae/transport/dubais-onpassive-metro-station-renamed-garmin-metro-station-1.500666071)
+world-trade-centre,World Trade Centre,name in service,2010-05-15,,https://www.khaleejtimes.com/uae/three-more-metro-stations-open-today,high,
+al-fardan-exchange,Nakheel,name in service,2010-10-15,2020-11-25,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high,
+al-fardan-exchange,Al Khail,name in service,2020-11-25,2025-03-18,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high,
+al-fardan-exchange,Al Fardan Exchange,name in service,2025-03-18,,https://www.mediaoffice.ae/en/news/2025/march/18-02/rta-grants-naming-rights-to-al-fardan-exchange-of-al-khail-metro-station,high,announced 18/19 Mar 2025; signage Apr-end Jun 2025 (https://www.thenationalnews.com/news/uae/2025/03/19/dubais-al-khail-metro-station-renamed-al-fardan-exchange-metro-station)
+business-bay,Business Bay,name in service,2010-10-15,,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high,
+dmcc,Jumeirah Lakes Towers,name in service,2010-10-15,2018-09-01,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high,
+dmcc,DMCC,name in service,2018-09-01,,https://gulfnews.com/uae/transport/jlt-station-to-be-renamed-dmcc-from-september-1-1.2265157,high,DMCC announced 13 Aug 2018 (https://www.prweb.com/releases/JLT_Metro_Renamed_DMCC_in_Line_with_Ongoing_Community_Connectivity_Strategy/prweb15688571.htm); RTA official switch 1 Sep 2018
+equiti,First Gulf Bank,name in service,2010-10-15,,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high,
+equiti,First Abu Dhabi Bank,name in service,,2020-11-25,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,medium,"RTA Nov 2020 release names it 'First Abu Dhabi Bank'; date of FGB->FAB switch not found (FAB formed 2017 by merger - inference, unverified)"
+equiti,Umm Al Sheif,name in service,2020-11-25,2022-04-18,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high,also spelled Umm Al Sheef
+equiti,Equiti,name in service,2022-04-18,,https://www.mediaoffice.ae/en/news/2022/april/18-04/rta-grants-equiti-group-naming-right,high,10-year deal; signage from Apr 2022
+insurancemarket,Sharaf DG,name in service,2010-10-15,2020-05-18,https://www.khaleejtimes.com/article/dubai-metro-opens-five-new-stations-on-red-line,high,opened under sponsor name (area: Al Barsha)
+insurancemarket,Mashreq,name in service,2020-05-18,2024-09-05,https://www.mediaoffice.ae/en/news/2020/may/18-05/rta-signs-metro-station-naming-rights-agreement-with-mashreq-bank,high,sign change 18 May-2 Jun 2020 (https://www.thenationalnews.com/uae/transport/dubai-s-rta-changes-names-of-three-metro-stations-1.1021286)
+insurancemarket,InsuranceMarket,name in service,2024-09-05,,https://www.mediaoffice.ae/en/news/2024/september/05-09/rta-awarded-insurancemarketae-naming-rights-of-mashreq-station-for-10-years,high,10-year deal
+life-pharmacy,Jebel Ali,name in service,2011-03-11,2015-06-28,https://gulfnews.com/uae/transport/jebel-ali-station-on-red-line-of-dubai-metro-opens-1.774907,high,terminus; 27th station opened
+life-pharmacy,UAE Exchange,name in service,2015-06-28,2025-05-05,https://gulfnews.com/uae/transport/jebel-ali-station-renamed-uae-exchange-1.1542236,high,RTA announcement 28 Jun 2015; Gulf News later cites 30 Jun 2015 as effective
+life-pharmacy,Life Pharmacy,name in service,2025-05-05,,https://www.mediaoffice.ae/en/news/2025/may/05-05/rta-grants-naming-rights-of-metro-station-to-life-pharmacy-under-a-10-year-agreement,high,10-year deal; signage May-Aug 2025
+abu-baker-al-siddique,Abu Baker Al Siddique,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+abu-hail,Abu Hail,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+al-ghubaiba,Al Ghubaiba,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+al-nahda,Al Nahda,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+al-qiyadah,Al Qiyadah,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+al-qusais,Al Qusais,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+al-ras,Al Ras,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+baniyas-square,Baniyas Square,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+dubai-airport-free-zone,Dubai Airport Free Zone,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+dubai-healthcare-city,Dubai Healthcare City,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+e-and,Etisalat,name in service,2011-09-09,2023-02-05,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+e-and,Etisalat by e&,name in service,2023-02-05,2024-09,https://www.khaleejtimes.com/uae/dubai-metro-stations-names-full-list,low,date from Khaleej Times/Dubizzle lists only; no RTA release found
+e-and,e&,name in service,2024-09,,https://en.wikipedia.org/wiki/E%26_(Dubai_Metro),low,Wikipedia gives 13 Sep 2024; unconfirmed by RTA
+gold-souq,Palm Deira,name in service,2011-09-09,2020-05-18,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+gold-souq,Gold Souq,name in service,2020-05-18,,https://www.mediaoffice.ae/en/news/2020/may/18-05/rta-signs-metro-station-naming-rights-agreement-with-mashreq-bank,high,sign change 18 May-2 Jun 2020
+oud-metha,Oud Metha,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,medium,
+salah-al-din,Salah Al Din,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+sharaf-dg,Al Fahidi,name in service,2011-09-09,2020-11-25,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,high,
+sharaf-dg,Sharaf DG,name in service,2020-11-25,,https://www.mediaoffice.ae/en/news/2020/november/24-11/rta-signs-with-sharaf-group-new-agreement-for-metro-station-naming-right-renames-4-other-stations,high,Sharaf Group deal announced 24 Nov 2020
+stadium,Stadium,name in service,2011-09-09,,https://www.meed.com/dubai-metro-green-line-to-open-9-september/,medium,
+danube,Jebel Ali Industrial,"planned name, never used in service",,2012-11-12,https://www.zawya.com/en/press-release/burjuman-danube-join-dubai-metro-stations-naming-rights-project-rta-ij8z138x,high,"naming rights to Danube announced 12 Nov 2012, before opening"
+danube,Danube,name in service,2012-12-12,,https://gulfnews.com/uae/transport/metro-to-add-red-line-station-on-121212-1.1116042,high,
+energy,DUBAL,"planned name, never used in service",,2009-08,https://gulfnews.com/uae/transport/names-of-two-key-metro-stations-changed-1.537015,medium,pre-opening name changed to Energy before Sep 2009
+energy,Energy,name in service,2013-09-30,,https://gulfnews.com/uae/transport/new-station-to-open-on-dubai-metro-red-line-1.1234208,high,
+al-jadaf,Al Jadaf,name in service,2014-03-01,,https://www.emirates247.com/news/emirates/2-new-dubai-metro-stations-on-green-line-open-2014-03-01-1.539916,high,
+creek,Creek,name in service,2014-03-01,,https://www.emirates247.com/news/emirates/2-new-dubai-metro-stations-on-green-line-open-2014-03-01-1.539916,high,
+tram-al-sufouh,Al Sufouh,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+tram-dubai-marina,Dubai Marina,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+tram-dubai-marina-mall,Dubai Marina Mall,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+tram-jbr-1,Jumeirah Beach Residence 1,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+tram-jbr-2,Jumeirah Beach Residence 2,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+tram-knowledge-village,Knowledge Village,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+tram-marina-towers,Marina Towers,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+tram-media-city,Media City,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+tram-mina-seyahi,Mina Al Seyahi,name in service,2014-11-11,,https://gulfnews.com/uae/dubai-tram-quick-facts-1.1404477,medium,"spelling in Gulf News 2014 list; RTA data now 'Mina Seyahi' - spelling variant, not a rename"
+tram-palm-jumeirah,Palm Jumeirah,name in service,2014-11-11,,https://gulfbusiness.com/en/2014/industry/dubai-tram-officially-launches-passenger-services-begin-next-day/,high,
+al-furjan,Al Furjan,name in service,2021-01-01,,https://www.mediaoffice.ae/en/news/2020/december/19-12/dubai-metro-route-2020-to-start,high,
+discovery-gardens,Discovery Gardens,name in service,2021-01-01,,https://www.mediaoffice.ae/en/news/2020/december/19-12/dubai-metro-route-2020-to-start,high,
+the-gardens,The Gardens,name in service,2021-01-01,,https://www.mediaoffice.ae/en/news/2020/december/19-12/dubai-metro-route-2020-to-start,high,
+dubai-investment-park,Dubai Investment Park,name in service,2021-06-01,,https://www.mediaoffice.ae/en/news/2021/may/22-05/al-tayer-dubai-investment-park-expo-stations-on-route-2020-to-open-on-june-1st,high,
+expo-2020,EXPO 2020,name in service,2021-06-01,,https://www.mediaoffice.ae/en/news/2021/may/22-05/al-tayer-dubai-investment-park-expo-stations-on-route-2020-to-open-on-june-1st,high,
+jumeirah-golf-estates,Jumeirah Golf Estates,name in service,2021-09-01,,https://www.mediaoffice.ae/en/news/2021/august/30-08/rta-opens-jumeirah-golf-estates-metro-station-on-sept-1st,high,
