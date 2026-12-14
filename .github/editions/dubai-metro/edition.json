@@ -1,0 +1,39 @@
+{
+  "name": "dubai-metro",
+  "github": "taza-ae/dubai-metro",
+  "doi": "",
+  "title": "Dubai Metro and Tram: Stations and Ridership",
+  "subtitle": "Every Dubai Metro and Tram station as it opened, with monthly station trips",
+  "pretty_name": "Dubai Metro and Tram network history and station ridership",
+  "licence": {
+    "hf": {
+      "license": "other",
+      "license_name": "dubai-open-data-licence-and-cc-by-4.0",
+      "license_link": "LICENSE.md"
+    },
+    "kaggle": "other",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "network/stations.csv", "network/stations.geojson", "network/lines.geojson", "network/station_names.csv", "network/events.csv",
+    "ridership/ridership_monthly.csv", "ridership/ridership_monthly.parquet", "ridership/ridership_annual.csv",
+    "ridership/rta_published_totals.csv", "ridership/loads_audit.csv", "ridership/NOTES.md",
+    "LICENSE.md", "NOTICE", "DATA-DICTIONARY.md", "SOURCES.md", "CHANGELOG.md", "CITATION.cff", "llms.txt"
+  ],
+  "hf_images": ["img/network-2029.png", "img/ridership-dots-2025.png"],
+  "cover": ".github/social-preview.png",
+  "hf_tags": ["dubai", "uae", "dubai-metro", "dubai-tram", "public-transport", "ridership", "railway", "geojson", "gtfs", "arabic", "open-data", "tabular", "geospatial"],
+  "hf_size": "1K<n<10K",
+  "hf_configs": [
+    {"config_name": "ridership_monthly", "data_files": "ridership/ridership_monthly.parquet", "default": true},
+    {"config_name": "ridership_annual", "data_files": "ridership/ridership_annual.csv"},
+    {"config_name": "stations", "data_files": "network/stations.csv"},
+    {"config_name": "station_names", "data_files": "network/station_names.csv"},
+    {"config_name": "events", "data_files": "network/events.csv"},
+    {"config_name": "rta_published_totals", "data_files": "ridership/rta_published_totals.csv"},
+    {"config_name": "loads_audit", "data_files": "ridership/loads_audit.csv"}
+  ],
+  "kaggle_keywords": ["transportation", "cities and urban areas", "geography", "tabular", "asia", "arabic"],
+  "notebook_title": "Dubai Metro ridership: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-metro"
+}
