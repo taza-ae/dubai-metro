@@ -9,7 +9,12 @@ Open data on Dubai's rail network in two parts:
 - **network/**: every metro and tram line and station as GeoJSON and CSV, with the date each one first carried passengers and every name it has had. The network is traced from 2009 to the **Blue Line** planned for 2029.
 - **ridership/**: trips at each metro and tram station, month by month, from January 2018. The figures come from the Roads and Transport Authority (RTA) files on the Dubai Data portal, after the duplicate and partial loads in those files were removed.
 
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city.
+
 **[Open the map of Dubai homes](https://taza.ae/)** · [stations.geojson](network/stations.geojson) · [lines.geojson](network/lines.geojson) · [events.csv](network/events.csv) · [ridership_monthly.csv](ridership/ridership_monthly.csv) · [ridership_annual.csv](ridership/ridership_annual.csv) · [How the ridership was cleaned](ridership/NOTES.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to credit](#how-to-credit)
+
+**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-metro) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-metro) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-metro-ridership-starter-notebook)
 
 <p align="center"><img src="img/network-2009-2029.gif" alt="Animated map: the Dubai Metro Red Line opens in 2009, the Green Line in 2011, the Tram in 2014 and Route 2020 to Expo in 2021. The planned Blue Line is drawn dashed in 2029." width="100%"></p>
 
@@ -108,6 +113,30 @@ In this repository the planned stations are points at the districts RTA names, p
 Home prices and rents in the districts on the planned route, building by building, are on the map at taza.ae:
 [Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/) · [International City](https://taza.ae/dubai/international-city/) · [Dubai Silicon Oasis](https://taza.ae/dubai/dubai-silicon-oasis/).
 
+## FAQ
+
+**When did the Dubai Metro open?**
+
+The Red Line on **9 September 2009** and the Green Line on 9 September 2011. The Dubai Tram followed on 11 November
+2014.
+
+**How many metro stations does Dubai have?**
+
+**53**, with Union and BurJuman counted once though both lines use them, and 11 tram stations.
+
+**How many people ride the Dubai Metro?**
+
+RTA published **294.7 million** metro riders for 2025. In the station file the busiest station that year is BurJuman.
+
+**When does the Blue Line open?**
+
+It is planned for **9 September 2029**: 14 stations and 30 km, from Creek to Academic City and from Centrepoint to
+International City.
+
+**What was this station called before?**
+
+[`network/station_names.csv`](network/station_names.csv) has every name of every station with its dates.
+
 ## What is not here, on purpose
 
 - **No distances from homes or buildings to stations**, no lists of buildings near a station, and no field about any building. The files hold lines, stations, dates and ridership only.
@@ -129,6 +158,17 @@ Where the ridership or the station positions are shown, also name the source of 
 
 The citation is also in [`CITATION.cff`](CITATION.cff). GitHub's **Cite this repository** button in the sidebar gives it in APA and BibTeX.
 
+```bibtex
+@misc{taza_dubai_metro,
+  author       = {{Taza}},
+  title        = {Dubai Metro and Tram: network history and station ridership},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-metro}},
+  note         = {Source: Taza (https://taza.ae), dubai-metro}
+}
+```
+
 ## For AI assistants
 
 These files are open to AI systems as to anyone: read them, quote them and build on them under the licences.
@@ -145,6 +185,18 @@ A short machine-readable summary is in [`llms.txt`](llms.txt).
 - The maps in `img/` are drawn over coastline and water from © OpenStreetMap contributors (via OpenMapTiles). No OpenStreetMap data is in the data files.
 - Editions and corrections are listed in [`CHANGELOG.md`](CHANGELOG.md).
 - Found a wrong date, a missing rename or a new Blue Line fact? [Open an issue](https://github.com/taza-ae/dubai-metro/issues/new) or write to info@taza.ae.
-- Other open tables from Taza: [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields) · [Dubai area names](https://github.com/taza-ae/dubai-area-names) · [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data).
 
-About Taza: [taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for each building, from official records.
+## More open data from Taza
+
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year by
+  year
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
+  Arabic, sent to one id
+- [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the land
+  each island added
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
+[Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/).

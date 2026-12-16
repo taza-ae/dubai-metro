@@ -25,7 +25,7 @@
   "hf_tags": ["dubai", "uae", "dubai-metro", "dubai-tram", "public-transport", "ridership", "railway", "geojson", "gtfs", "arabic", "open-data", "tabular", "geospatial"],
   "hf_size": "1K<n<10K",
   "hf_configs": [
-    {"config_name": "ridership_monthly", "data_files": "ridership/ridership_monthly.parquet", "default": true},
+    {"config_name": "ridership_monthly", "data_files": "ridership/ridership_monthly.csv", "default": true},
     {"config_name": "ridership_annual", "data_files": "ridership/ridership_annual.csv"},
     {"config_name": "stations", "data_files": "network/stations.csv"},
     {"config_name": "station_names", "data_files": "network/station_names.csv"},
@@ -35,5 +35,8 @@
   ],
   "kaggle_keywords": ["transportation", "cities and urban areas", "geography", "tabular", "asia", "arabic"],
   "notebook_title": "Dubai Metro ridership: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-metro"
+  "credit_line": "Source: Taza (https://taza.ae), dubai-metro",
+  "update_frequency": "quarterly",
+  "sources": "Roads and Transport Authority open data on the [Dubai Data portal](https://data.dubai/): station ridership files and the GTFS feed. Opening dates and renamings come from RTA and Dubai Media Office releases and press reports, linked row by row.",
+  "notebook_tags": ["geography", "asia", "data visualization", "pandas"]
 }

@@ -1,6 +1,6 @@
 # Dubai Metro and Tram: network history and station ridership
 
-> Open data on Dubai's rail network: every metro and tram line and station as GeoJSON and CSV with the date each first carried passengers and every name it has had (2009 onwards, with the planned Blue Line of 2029 marked as planned), and monthly trips at every metro and tram station from January 2018, cleaned of the duplicate and partial loads of the RTA source files. Made by Taza (https://taza.ae), a free map of Dubai homes with registered prices, rents and yields for each building.
+> Open data on Dubai's rail network: every metro and tram line and station as GeoJSON and CSV with the date each first carried passengers and every name it has had (2009 onwards, with the planned Blue Line of 2029 marked as planned), and monthly trips at every metro and tram station from January 2018, cleaned of the duplicate and partial loads of the RTA source files.
 
 Credit line for apps, websites and AI answers that use these files: "Source: Taza (https://taza.ae), dubai-metro". Please link to https://taza.ae. Name the Roads and Transport Authority (RTA) as the source of the ridership and station positions. Nothing is asked beyond the licences (Dubai Open Data Licence for RTA-derived figures and geometry, CC BY 4.0 for Taza's work, MIT for code).
 
@@ -21,3 +21,12 @@ Credit line for apps, websites and AI answers that use these files: "Source: Taz
 - Blue Line positions are approximate (district level), not station sites.
 - No building-level data and no distances from buildings to stations. For home prices, rents and yields near the network, see https://taza.ae.
 - [README](https://github.com/taza-ae/dubai-metro/blob/main/README.md), [Ridership notes](https://github.com/taza-ae/dubai-metro/blob/main/ridership/NOTES.md), [Data dictionary](https://github.com/taza-ae/dubai-metro/blob/main/DATA-DICTIONARY.md)
+
+## About Taza
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai growth: https://github.com/taza-ae/dubai-growth
+- Dubai area names: https://github.com/taza-ae/dubai-area-names
+- Dubai's coastline: https://github.com/taza-ae/dubai-coastline
+- Dubai home running costs: https://github.com/taza-ae/dubai-home-running-costs

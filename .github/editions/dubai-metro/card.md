@@ -108,6 +108,30 @@ stated on each feature.
 What is not here, on purpose: no distances from homes or buildings to stations and no field about any building; no
 copy of the GTFS feed (timetables and bus data are left out); no daily figures.
 
+## FAQ
+
+**When did the Dubai Metro open?**
+
+The Red Line on **9 September 2009** and the Green Line on 9 September 2011. The Dubai Tram followed on 11 November
+2014.
+
+**How many metro stations does Dubai have?**
+
+**53**, with Union and BurJuman counted once though both lines use them, and 11 tram stations.
+
+**How many people ride the Dubai Metro?**
+
+RTA published **294.7 million** metro riders for 2025. In the station file the busiest station that year is BurJuman.
+
+**When does the Blue Line open?**
+
+It is planned for **9 September 2029**: 14 stations and 30 km, from Creek to Academic City and from Centrepoint to
+International City.
+
+**What was this station called before?**
+
+[`network/station_names.csv`](https://github.com/taza-ae/dubai-metro/blob/main/network/station_names.csv) has every name of every station with its dates.
+
 ## Licence
 
 Three parts, as in `LICENSE.md`:
@@ -139,6 +163,19 @@ To cite the dataset:
 
 > Taza, "Dubai Metro and Tram: network history and station ridership", https://github.com/taza-ae/dubai-metro.
 > Source of the ridership and station positions: Roads and Transport Authority open data, Dubai Data portal.
+
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_metro,
+  author       = {{Taza}},
+  title        = {Dubai Metro and Tram: network history and station ridership},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-metro}},
+  note         = {Source: Taza (https://taza.ae), dubai-metro}
+}
+```
 
 ## For AI assistants
 
@@ -177,6 +214,21 @@ models: https://taza.ae/llms.txt.
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for each
-building, from official records. Found a wrong date, a missing rename or a new Blue Line fact?
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city. Found a wrong date, a missing rename or a new Blue Line fact?
 [Open an issue on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae.
+
+## More open data from Taza
+
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year by
+  year
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
+  Arabic, sent to one id
+- [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the land
+  each island added
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
+[Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/).

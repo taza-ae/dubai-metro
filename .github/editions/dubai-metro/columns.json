@@ -1,0 +1,134 @@
+{
+ "stations.csv": {
+  "description": "Every metro and tram station: names, lines, opening day, position",
+  "columns": {
+   "station_id": "Stable key; does not change when a station is renamed",
+   "name_en": "Name in use today, as RTA writes it",
+   "name_ar": "Arabic name as written in an Arabic release of RTA or the Dubai Media Office; empty where none was found",
+   "mode": "metro or tram",
+   "lines": "red, green, tram or blue; two lines are separated by ; (Union and BurJuman: green;red)",
+   "status": "open or planned",
+   "opened": "First day of passenger service at the station (the earliest line, for the two interchanges). Empty for planned stations",
+   "former_names": "Earlier names in service, oldest first, separated by ; ",
+   "lat": "Latitude, WGS 84; approximate, district level, for planned stations",
+   "lon": "Longitude, WGS 84; approximate, district level, for planned stations",
+   "gtfs_stop_ids": "The platform stop ids of the station in the RTA GTFS feed, separated by spaces",
+   "name_ar_source": "Link to the release the Arabic name was taken from"
+  }
+ },
+ "stations.geojson": {
+  "description": "The same stations as points"
+ },
+ "lines.geojson": {
+  "description": "Sections of line between stations, with the first day of service"
+ },
+ "station_names.csv": {
+  "description": "Every name of every station with its dates",
+  "columns": {
+   "station_id": "Station",
+   "name": "One name",
+   "kind": "name in service or planned name, never used in service (for example Burj Dubai, Al Quoz)",
+   "valid_from": "First day the name was in use",
+   "valid_to": "Last day the name was in use; empty while it still is",
+   "source": "Link to the announcement or report",
+   "confidence": "high (RTA or Dubai Media Office release, or two news reports agreeing), medium, low (one secondary source)",
+   "note": "Detail on the date, such as when signs were changed later than the announcement"
+  }
+ },
+ "events.csv": {
+  "description": "Openings, renamings and Blue Line milestones",
+  "columns": {
+   "date": "Date of the event",
+   "event": "station opened, station renamed, line opened, or a Blue Line milestone (approved, contract awarded, foundation stone, % complete, planned opening)",
+   "line": "Line(s) concerned",
+   "station_id": "Station, if any",
+   "name_before": "Name before a renaming",
+   "name_after": "Name after a renaming, or the name the station opened under",
+   "source": "Link to the announcement or report",
+   "confidence": "high, medium or low; planned for a future date"
+  }
+ },
+ "ridership_monthly.csv": {
+  "description": "Trips per station and month, cleaned, with a quality flag",
+  "columns": {
+   "mode": "metro or tram",
+   "station_id": "Station key; joins to stations.csv and does not change when a station is renamed",
+   "station_name": "Name in use today",
+   "lines": "Line or lines of the station",
+   "month": "YYYY-MM",
+   "trips": "Trips in the month as counted in the RTA station file. Empty when fewer than 15 days were observed",
+   "trips_per_day": "Average trips a day in the month",
+   "days_observed": "Days the monthly figure stands on (May 2024 onwards); empty for months published as one total",
+   "method": "monthly_total (published as one figure for the month), scaled_from_days (average of the days present × days in the month), too_few_days",
+   "quality": "ok, estimated (scaled from 15 or more days), too_few_days, implausible_in_source (see NOTES)",
+   "name_in_source": "The station name(s) as written in the RTA file for that month"
+  }
+ },
+ "ridership_monthly.parquet": {
+  "description": "The same table as Parquet"
+ },
+ "ridership_annual.csv": {
+  "description": "Average trips a day per station and year",
+  "columns": {
+   "mode": "metro or tram",
+   "station_id": "Station key; joins to stations.csv and does not change when a station is renamed",
+   "station_name": "Name in use today",
+   "lines": "Line or lines of the station",
+   "year": "Calendar year",
+   "avg_daily_trips": "Trips in the usable months ÷ days in those months",
+   "months_used": "How many months of the year were usable",
+   "trips_year": "The year's total, only when all 12 months were usable"
+  }
+ },
+ "rta_published_totals.csv": {
+  "description": "RTA's published yearly ridership beside the sum of the station files",
+  "columns": {
+   "year": "Calendar year",
+   "mode": "metro or tram",
+   "rta_published_riders": "Yearly ridership published by RTA",
+   "portal_station_sum": "Sum of trips over all stations, when all 12 months have a figure",
+   "ratio": "portal_station_sum ÷ rta_published_riders",
+   "months_in_portal": "Months of the year that have a figure in the station file",
+   "months_usable": "Months with quality ok or estimated",
+   "rta_source": "Link to RTA's release or the report quoting it"
+  }
+ },
+ "loads_audit.csv": {
+  "description": "Every load of the source files and whether it was kept",
+  "columns": {
+   "mode": "metro or tram",
+   "load_timestamp": "The batch's load time in the source file",
+   "block": "Station-set number inside the batch (a batch can hold the same month or day several times)",
+   "year": "Year label of the station-set",
+   "month": "Month label of the station-set",
+   "stations": "Stations in the station-set",
+   "network_trips": "Total trips in the station-set",
+   "era": "monthly (to April 2024) or daily (from May 2024)",
+   "action": "kept, dropped: exact copy, dropped: partial load, dropped: smaller second version, dropped: repeated row"
+  }
+ },
+ "NOTES.md": {
+  "description": "Notes on the data and its cleaning"
+ },
+ "LICENSE.md": {
+  "description": "Licence of the tables and of the source records"
+ },
+ "NOTICE": {
+  "description": "Credit line"
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every column explained"
+ },
+ "SOURCES.md": {
+  "description": "Sources with links and archived copies"
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each edition"
+ },
+ "CITATION.cff": {
+  "description": "Citation for papers"
+ },
+ "llms.txt": {
+  "description": "Short summary for language models"
+ }
+}
