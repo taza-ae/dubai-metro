@@ -1,7 +1,7 @@
 {
   "title": "Dubai Metro and Tram: network history and station ridership",
   "upload_type": "dataset",
-  "description": "<p>The Dubai Metro and Dubai Tram network as GeoJSON and CSV: every line section and station with its first day of passenger service and every name it has had, from 2009, with the planned Blue Line marked as planned. Monthly trips at every metro and tram station from January 2018, cleaned of the duplicate and partial loads of the source files, with quality flags and the Roads and Transport Authority's published yearly totals for comparison.</p><p>Derived from Roads and Transport Authority (RTA) open data on the Dubai Data portal. RTA has not reviewed or endorsed these files. Credit: Source: Taza (https://taza.ae), dubai-metro.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>The Dubai Metro and Dubai Tram network as GeoJSON and CSV: every line section and station with its first day of passenger service and every name it has had, from 2009, with the planned Blue Line marked as planned. Monthly trips at every metro and tram station from January 2018, cleaned of the duplicate and partial loads of the source files, with quality flags and the Roads and Transport Authority's published yearly totals for comparison.</p><p>Derived from Roads and Transport Authority (RTA) open data on the Dubai Data portal. RTA has not reviewed or endorsed these files. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, dubai-metro.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
   "creators": [
     {
       "name": "Taza"
@@ -32,6 +32,16 @@
       "identifier": "https://www.kaggle.com/datasets/tazaae/dubai-metro",
       "relation": "isVariantFormOf",
       "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/spaces/taza-ae/dubai-metro-timeline",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
     },
     {
       "identifier": "https://github.com/taza-ae",
