@@ -1,7 +1,7 @@
 {
   "name": "dubai-metro",
   "github": "taza-ae/dubai-metro",
-  "doi": "",
+  "doi": "10.5281/zenodo.25319056",
   "title": "Dubai Metro and Tram: Stations and Ridership",
   "subtitle": "Every Dubai Metro and Tram station as it opened, with monthly station trips",
   "pretty_name": "Dubai Metro and Tram network history and station ridership",

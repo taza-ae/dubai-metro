@@ -4,6 +4,8 @@
 
 # Dubai Metro and Tram: network history and station ridership
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319056.svg)](https://doi.org/10.5281/zenodo.25319056)
+
 Open data on Dubai's rail network in two parts:
 
 - **network/**: every metro and tram line and station as GeoJSON and CSV, with the date each one first carried passengers and every name it has had. The network is traced from 2009 to the **Blue Line** planned for 2029.
@@ -14,7 +16,7 @@ about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [stations.geojson](network/stations.geojson) · [lines.geojson](network/lines.geojson) · [events.csv](network/events.csv) · [ridership_monthly.csv](ridership/ridership_monthly.csv) · [ridership_annual.csv](ridership/ridership_annual.csv) · [How the ridership was cleaned](ridership/NOTES.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to credit](#how-to-credit)
 
-**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-metro) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-metro) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-metro-ridership-starter-notebook)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319056) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-metro) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-metro) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-metro-ridership-starter-notebook)
 
 <p align="center"><img src="img/network-2009-2029.gif" alt="Animated map: the Dubai Metro Red Line opens in 2009, the Green Line in 2011, the Tram in 2014 and Route 2020 to Expo in 2021. The planned Blue Line is drawn dashed in 2029." width="100%"></p>
 
@@ -153,7 +155,7 @@ Where the ridership or the station positions are shown, also name the source of 
 
 ## How to cite
 
-> Taza, "Dubai Metro and Tram: network history and station ridership", https://github.com/taza-ae/dubai-metro.
+> Taza, "Dubai Metro and Tram: network history and station ridership", https://github.com/taza-ae/dubai-metro, https://doi.org/10.5281/zenodo.25319056.
 > Source of the ridership and station positions: Roads and Transport Authority open data, Dubai Data portal.
 
 The citation is also in [`CITATION.cff`](CITATION.cff). GitHub's **Cite this repository** button in the sidebar gives it in APA and BibTeX.
@@ -165,6 +167,7 @@ The citation is also in [`CITATION.cff`](CITATION.cff). GitHub's **Cite this rep
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-metro}},
+  doi          = {10.5281/zenodo.25319056},
   note         = {Source: Taza (https://taza.ae), dubai-metro}
 }
 ```
