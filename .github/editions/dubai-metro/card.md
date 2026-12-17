@@ -220,15 +220,15 @@ about the city. Found a wrong date, a missing rename or a new Blue Line fact?
 
 ## More open data from Taza
 
-- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year by
-  year
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
-  Arabic, sent to one id
-- [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the land
-  each island added
+- [Small live maps of Dubai](https://github.com/taza-ae/taza-demos): Makani finder, the coastline through time and
+  the metro as it grew
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
+  by year
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
+  and Arabic, sent to one id
 - [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
   sewerage fees, Salik and parking as data, with Python and JavaScript libraries
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
 [Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/).
