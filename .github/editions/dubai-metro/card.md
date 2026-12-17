@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-metro"><img src="img/cover.png" alt="Dubai Metro open dataset: every line and station as it opened, and the trips at each station, month by month. Red Line, Green Line, Tram, Blue Line (planned). Roads and Transport Authority open data. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai Metro and Tram: network history and station ridership
@@ -12,6 +14,7 @@ Open data on Dubai's rail network in two parts:
   files on the Dubai Data portal, after the duplicate and partial loads in those files were removed.
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (scripts, animated maps, tests) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-metro)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-metro)<!--/kaggle-->
 
 <!--hf-->
@@ -161,7 +164,8 @@ Authority (RTA) open data*.
 
 To cite the dataset:
 
-> Taza, "Dubai Metro and Tram: network history and station ridership", https://github.com/taza-ae/dubai-metro.
+> Taza, "Dubai Metro and Tram: network history and station ridership", https://github.com/taza-ae/dubai-metro,
+> doi:{{DOI}}.
 > Source of the ridership and station positions: Roads and Transport Authority open data, Dubai Data portal.
 
 As BibTeX:
@@ -173,6 +177,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-metro}},
+  doi          = {{{DOI}}},
   note         = {Source: Taza (https://taza.ae), dubai-metro}
 }
 ```
