@@ -52,7 +52,7 @@ Every batch, with the decision taken on it, is listed in [`loads_audit.csv`](loa
 
 **Metro, October 2020 to April 2021.** The monthly totals are 0.5–2.8 million trips. September 2020 had 9.1 million and May 2021 had 14.4 million, while the metro ran normally in between. RTA's published total for 2020 is 113.6 million; the station file adds up to 86.8 million. These seven months are kept as published but flagged `quality = implausible_in_source`.
 
-**Tram, from October 2020.** The tram figures drop from about 300 thousand a month to a few thousand and stay there, for example 432 thousand for all of 2021 against RTA's published 5.34 million. Every tram month from October 2020 is flagged `implausible_in_source`. For 2018 and 2019 the tram figures add up to RTA's published totals.
+**Tram, from October 2020.** The tram figures drop from about 300 thousand a month to a few tens of thousands and stay low, for example 432 thousand for all of 2021 against RTA's published 5.34 million. Every tram month from October 2020 is flagged `implausible_in_source`. For 2018 and 2019 the tram figures add up to RTA's published totals.
 
 ## The station files against RTA's published totals
 

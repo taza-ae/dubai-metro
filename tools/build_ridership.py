@@ -34,7 +34,7 @@ METRO_NAMES={ # name in the portal file -> station_id
 TRAM_NAMES={'Al Sufouh':'tram-al-sufouh','Knowledge Village':'tram-knowledge-village','Media City':'tram-media-city','Palm Jumeirah':'tram-palm-jumeirah',
 'Mina Seyahi':'tram-mina-seyahi','Marina Towers':'tram-marina-towers','Dubai Marina':'tram-dubai-marina','Dubai Marina Mall':'tram-dubai-marina-mall',
 'Jumeirah Beach Residence 1':'tram-jbr-1','Jumeirah Beach Residence 2':'tram-jbr-2','Jumeirah Lakes Towers':'tram-jumeirah-lakes-towers'}
-# months where the portal's own figures are implausible (see NOTES): network falls 80-95 % with service running
+# months where the portal's own figures are implausible (see NOTES): network falls 70-95 % with service running
 SUSPECT={'metro':[(2020,10),(2020,11),(2020,12),(2021,1),(2021,2),(2021,3),(2021,4)],
          'tram':'from-2020-10'}
 

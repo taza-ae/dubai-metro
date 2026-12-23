@@ -68,7 +68,7 @@ The full story of the source files is in [`ridership/NOTES.md`](ridership/NOTES.
   - Some days are missing.
   - The cleaned table keeps each day once and estimates the month from the days present.
   - It says how many days each month stands on, and gives no monthly total for a month with fewer than 15 good days.
-- **Metro, October 2020 to April 2021:** the source figures fall 80–95% while trains ran. They are kept but flagged `implausible_in_source`.
+- **Metro, October 2020 to April 2021:** the source figures fall 70–95% while trains ran. They are kept but flagged `implausible_in_source`.
 - **Tram since October 2020:** the source figures are a small fraction of RTA's published tram ridership (for example 432 thousand against 5.34 million in 2021). They are kept but flagged `implausible_in_source`.
 - **Missing months:** the source has no metro figures for September to November 2023.
 
