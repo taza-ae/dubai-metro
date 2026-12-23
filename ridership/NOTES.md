@@ -22,7 +22,7 @@ appear many times. The script that does the cleaning is [`tools/build_ridership.
 - **A repeated row.** April 2024 has Abu Hail twice with the same figure. It is kept once.
 - **Missing months.** There is no metro batch for September, October or November 2023, and none for several tram months (see the table at the end).
 
-**May 2024 onwards: one batch per day.** From the batch loaded on 12 June 2024, each batch is one day's trips at every station, still labelled only with year and month. A normal day is 0.6 to 1.3 million metro trips, against 25 to 35 million for a full month. Problems:
+**May 2024 onwards: one batch per day.** From the batch loaded on 12 June 2024, each batch is one day's trips at every station, still labelled only with year and month. A normal day is 0.6 to 1.5 million metro trips, against 22 to 32 million for a full month in 2023 and early 2024. Problems:
 
 - **Days loaded more than once.** Some days were loaded twice or more. The February 2026 batch, loaded on 26 March 2026, holds the same day 22 times. A day whose station-by-station figures are identical to a day already kept for that month is dropped as a copy.
 - **Partial days.** Some batches stopped part-way. Of the 23 metro batches dropped as partial, 21 hold 5–11% of a normal day, one holds 41% and one a single station. Weekends and holidays fall to 60–75% of a normal day, never below that, so any batch under **half of the month's median day** is dropped as partial. A batch that lacks some stations is dropped too.
