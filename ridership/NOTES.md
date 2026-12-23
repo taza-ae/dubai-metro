@@ -84,7 +84,7 @@ Two mappings need care:
 - **Sharaf DG.** The name "Sharaf DG Metro Station" in 2018–2020 is the **Red Line** station now called InsuranceMarket. The Green Line station now called Sharaf DG appears in the file as "Al Fahidi".
 - **Several names in one month.** Where a station appears under two names in the same month, for example "Palm Deira" and "Gold Souq" in 2020, the rows are added together.
 
-Nakheel Harbour & Tower (now National Paints) has no rows in 2019, nor in most of 2018 and 2020. Union and BurJuman have one row each: the source does not split them by line.
+Nakheel Harbour & Tower (now National Paints) has a row for January 2018 only, none in 2019, and only 4 to 140 trips a month in the ten months of 2020 it appears in. Union and BurJuman have one row each: the source does not split them by line.
 
 ## Months with no figures
 
