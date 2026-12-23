@@ -31,8 +31,8 @@ Points of doubt, left visible in the files:
 - **Announced and approved, 24 Nov 2023:** https://www.arabianbusiness.com/industries/transport/dubai-metro-sheikh-mohammed-announces-5bn-blue-line-with-first-train-over-creek
 - **Contract awarded, 19 Dec 2024** (MAPA, LIMAK, CRRC; AED 20.5 billion; opening 9 Sep 2029): https://www.mediaoffice.ae/en/news/2024/december/19-12/rta-awards-dubai-metro-blue-line-contract
 - **Foundation stone, 9 Jun 2025** (Emaar Properties station at Dubai Creek Harbour): https://www.mediaoffice.ae/en/news/2025/june/09-06/mohammed-bin-rashid-lays-foundation-stone-for-dubai-metro-blue-line
-- **Tunnelling starts, 3 May 2026** (20% complete): https://www.mediaoffice.ae/en/news/2026/may/03-05/mohammed-bin-rashid-inaugurates-tunneling-works-for-the-dubai-metro-blue-line-tunnels
 - **10% complete, 9 Nov 2025:** https://www.thenationalnews.com/news/uae/2025/11/09/dubai-metro-blue-line-10-complete-rta-says
+- **Tunnelling starts, 3 May 2026** (20% complete): https://www.mediaoffice.ae/en/news/2026/may/03-05/mohammed-bin-rashid-inaugurates-tunneling-works-for-the-dubai-metro-blue-line-tunnels
 - **30% complete, 22 Nov 2026:** https://www.gulftoday.ae/news/2026/11/22/dubai-metro-blue-line-project-is-30-complete-and-to-be-operational-on-sep9-2029
 
 How the planned stations were placed:
