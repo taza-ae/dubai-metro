@@ -26,7 +26,7 @@ about the city.
 
 | Line | First passenger service | Stations today | Notes |
 |---|---|---|---|
-| Red Line | 9 Sep 2009 | 35 | Extended to Ibn Battuta on 30 Apr 2010 and to Jebel Ali (now Life Pharmacy) on 11 Mar 2011. Route 2020 branch to Expo opened 1 Jan 2021 and 1 Jun 2021 |
+| Red Line | 9 Sep 2009 | 35 | Extended to Ibn Battuta on 30 Apr 2010 and to Jebel Ali (now Life Pharmacy) on 11 Mar 2011. Route 2020 branch to Expo opened 1 Jan 2021 and 1 Jun 2021, with Jumeirah Golf Estates on 1 Sep 2021 |
 | Green Line | 9 Sep 2011 | 20 | Al Jadaf and Creek opened on 1 Mar 2014 |
 | Dubai Tram | 11 Nov 2014 | 11 | No station has been renamed |
 | Blue Line | planned for 9 Sep 2029 | 14 announced | 30 km in two routes: Creek to Academic City, and Centrepoint to International City 1. Contract awarded 19 Dec 2024, foundation stone laid 9 Jun 2025 |
