@@ -62,7 +62,7 @@ Trips a day at the busiest stations, as counted in the RTA station files (averag
 
 The full story of the source files is in [`ridership/NOTES.md`](ridership/NOTES.md). In short:
 
-- **From June 2024 the "monthly" file holds days, not months.** The portal stopped loading monthly totals and loaded one day at a time, each day labelled only with its month.
+- **From May 2024 the "monthly" file holds days, not months.** The portal stopped loading monthly totals and loaded one day at a time, each day labelled only with its month.
   - Some days were loaded twice. The February 2026 day was loaded 22 times.
   - Some loads stopped part-way, at about a tenth of a normal day.
   - Some days are missing.

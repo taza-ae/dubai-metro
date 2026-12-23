@@ -26,7 +26,7 @@ appear many times. The script that does the cleaning is [`tools/build_ridership.
 
 - **Days loaded more than once.** Some days were loaded twice or more. The February 2026 batch, loaded on 26 March 2026, holds the same day 22 times. A day whose station-by-station figures are identical to a day already kept for that month is dropped as a copy.
 - **Partial days.** Some batches stopped part-way. Of the 23 metro batches dropped as partial, 21 hold 5–11% of a normal day, one holds 41% and one a single station. Weekends and holidays fall to 60–75% of a normal day, never below that, so any batch under **half of the month's median day** is dropped as partial. A batch that lacks some stations is dropped too.
-- **Missing days.** Most months have 24–30 good days. Others have very few: May 2024 has 7, October 2024 has 4, and March to August 2026 have one each. The source holds nothing for those other days.
+- **Missing days.** Most months have 24–30 good days. Others have very few: May 2024 has 7, October 2024 has 4, and February to August 2026 have one each. The source holds nothing for those other days.
 
 For each month of this era, the cleaned table gives:
 
