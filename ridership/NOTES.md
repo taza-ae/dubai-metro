@@ -56,7 +56,7 @@ Every batch, with the decision taken on it, is listed in [`loads_audit.csv`](loa
 
 ## The station files against RTA's published totals
 
-RTA publishes the year's metro and tram ridership each spring. The sum of the station files, for years where all 12 months are usable:
+RTA publishes the year's metro and tram ridership each February. The sum of the station files, for years where all 12 months are usable:
 
 | Year | Mode | RTA published | Sum of station files | Ratio |
 |---|---|---:|---:|---:|
