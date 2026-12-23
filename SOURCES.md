@@ -14,14 +14,15 @@ All three are published under the Dubai Open Data Licence. Only the rail routes 
 ## Dates and names
 
 Each opening date and each name in `network/events.csv` and `network/station_names.csv` carries its own source link
-and a confidence level. Most come from releases of RTA and the Government of Dubai Media Office
-(https://www.mediaoffice.ae/). The rest come from Gulf News, Khaleej Times, The National, Railway Gazette, MEED and Zawya. Wikipedia
-was used only to find leads; the two facts that rest on it alone (the e& renaming dates) are marked `low`.
+and a confidence level (one name has no link, see the points of doubt below). Most come from releases of RTA and the
+Government of Dubai Media Office (https://www.mediaoffice.ae/). The rest come from Gulf News, Khaleej Times, The
+National, Railway Gazette, MEED and Zawya. Wikipedia was used only to find leads; the two facts that rest on it alone
+(the e& renaming dates) are marked `low`.
 
 Points of doubt, left visible in the files:
 
 - **First Gulf Bank to First Abu Dhabi Bank:** no date was found. The bank merger of 2017 is the likely moment.
-- **Deira City Centre to City Centre Deira:** no date was found. RTA's network map of August 2021 still has the old word order.
+- **Deira City Centre to City Centre Deira:** no date was found. RTA's network map of August 2021 still has the old word order. The row of the current name has no dates and no source link; its spelling is the GTFS feed's.
 - **Etisalat to "Etisalat by e&" (February 2023) and to "e&" (September 2024):** from news lists only.
 - **Green Line, 9 September 2011:** RTA counts 18 stations at the opening. One trade report leaves Stadium and Oud Metha out of its list, so both are marked `medium`.
 - **Renames:** the date given is the announcement or effective date in the source. New signs often went up weeks later.
