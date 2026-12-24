@@ -124,4 +124,4 @@ Built from months with `quality` = `ok` or `estimated` only.
 | year, month | Labels of the station-set |
 | stations, network_trips | Rows and total trips in the station-set |
 | era | `monthly` (to April 2024) or `daily` (from May 2024) |
-| action | `kept`, `dropped: exact copy`, `dropped: partial load`, `dropped: smaller second version`, `dropped: repeated row` |
+| action | `kept`, `joined: larger figure of each station` (one month or day given in two halves; see [NOTES](ridership/NOTES.md)), `dropped: exact copy`, `dropped: partial load`, `dropped: smaller second version`, `dropped: repeated row` |

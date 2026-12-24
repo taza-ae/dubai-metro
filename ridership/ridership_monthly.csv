@@ -67,7 +67,7 @@ metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2023-05,548846.0,17705,,
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2023-06,515811.0,17194,,monthly_total,ok,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2023-07,474341.0,15301,,monthly_total,ok,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2023-08,499528.0,16114,,monthly_total,ok,Abu Baker Al Siddique Metro Station
-metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2023-12,208828.0,6736,,monthly_total,ok,Abu Baker Al Siddique Metro Station
+metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2023-12,574442.0,18530,,monthly_total,ok,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2024-01,628686.0,20280,,monthly_total,ok,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2024-02,619703.0,21369,,monthly_total,ok,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2024-03,637802.0,20574,,monthly_total,ok,Abu Baker Al Siddique Metro Station
@@ -85,7 +85,7 @@ metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025-02,596493.0,21303,2
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025-03,638852.0,20608,28.0,scaled_from_days,estimated,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025-04,598034.0,19934,29.0,scaled_from_days,estimated,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025-05,656238.0,21169,28.0,scaled_from_days,estimated,Abu Baker Al Siddique Metro Station
-metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025-06,567951.0,18932,26.0,scaled_from_days,estimated,Abu Baker Al Siddique Metro Station
+metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025-06,591661.0,19722,26.0,scaled_from_days,estimated,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025-07,643378.0,20754,29.0,scaled_from_days,estimated,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025-08,633737.0,20443,24.0,scaled_from_days,estimated,Abu Baker Al Siddique Metro Station
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025-09,635109.0,21170,26.0,scaled_from_days,estimated,Abu Baker Al Siddique Metro Station
@@ -370,7 +370,7 @@ metro,airport-terminal-1,Airport Terminal 1,red,2023-05,343702.0,11087,,monthly_
 metro,airport-terminal-1,Airport Terminal 1,red,2023-06,324242.0,10808,,monthly_total,ok,Airport Terminal 1 Metro Station
 metro,airport-terminal-1,Airport Terminal 1,red,2023-07,315894.0,10190,,monthly_total,ok,Airport Terminal 1 Metro Station
 metro,airport-terminal-1,Airport Terminal 1,red,2023-08,317470.0,10241,,monthly_total,ok,Airport Terminal 1 Metro Station
-metro,airport-terminal-1,Airport Terminal 1,red,2023-12,125324.0,4043,,monthly_total,ok,Airport Terminal 1 Metro Station
+metro,airport-terminal-1,Airport Terminal 1,red,2023-12,356133.0,11488,,monthly_total,ok,Airport Terminal 1 Metro Station
 metro,airport-terminal-1,Airport Terminal 1,red,2024-01,389709.0,12571,,monthly_total,ok,Airport Terminal 1 Metro Station
 metro,airport-terminal-1,Airport Terminal 1,red,2024-02,376849.0,12995,,monthly_total,ok,Airport Terminal 1 Metro Station
 metro,airport-terminal-1,Airport Terminal 1,red,2024-03,381450.0,12305,,monthly_total,ok,Airport Terminal 1 Metro Station
@@ -471,7 +471,7 @@ metro,airport-terminal-3,Airport Terminal 3,red,2023-05,197502.0,6371,,monthly_t
 metro,airport-terminal-3,Airport Terminal 3,red,2023-06,193734.0,6458,,monthly_total,ok,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2023-07,174896.0,5642,,monthly_total,ok,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2023-08,174201.0,5619,,monthly_total,ok,Airport Terminal 3 Metro Station
-metro,airport-terminal-3,Airport Terminal 3,red,2023-12,80230.0,2588,,monthly_total,ok,Airport Terminal 3 Metro Station
+metro,airport-terminal-3,Airport Terminal 3,red,2023-12,217665.0,7021,,monthly_total,ok,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2024-01,229087.0,7390,,monthly_total,ok,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2024-02,221290.0,7631,,monthly_total,ok,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2024-03,221725.0,7152,,monthly_total,ok,Airport Terminal 3 Metro Station
@@ -489,7 +489,7 @@ metro,airport-terminal-3,Airport Terminal 3,red,2025-02,214005.0,7643,25.0,scale
 metro,airport-terminal-3,Airport Terminal 3,red,2025-03,215481.0,6951,28.0,scaled_from_days,estimated,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2025-04,219423.0,7314,29.0,scaled_from_days,estimated,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2025-05,226759.0,7315,28.0,scaled_from_days,estimated,Airport Terminal 3 Metro Station
-metro,airport-terminal-3,Airport Terminal 3,red,2025-06,201548.0,6718,26.0,scaled_from_days,estimated,Airport Terminal 3 Metro Station
+metro,airport-terminal-3,Airport Terminal 3,red,2025-06,209770.0,6992,26.0,scaled_from_days,estimated,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2025-07,224939.0,7256,29.0,scaled_from_days,estimated,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2025-08,214833.0,6930,24.0,scaled_from_days,estimated,Airport Terminal 3 Metro Station
 metro,airport-terminal-3,Airport Terminal 3,red,2025-09,219655.0,7322,26.0,scaled_from_days,estimated,Airport Terminal 3 Metro Station
@@ -747,7 +747,7 @@ metro,al-garhoud,Al Garhoud,red,2023-05,378295.0,12203,,monthly_total,ok,GGICO  
 metro,al-garhoud,Al Garhoud,red,2023-06,326382.0,10879,,monthly_total,ok,GGICO  Metro Station
 metro,al-garhoud,Al Garhoud,red,2023-07,298698.0,9635,,monthly_total,ok,GGICO  Metro Station
 metro,al-garhoud,Al Garhoud,red,2023-08,328519.0,10597,,monthly_total,ok,GGICO  Metro Station
-metro,al-garhoud,Al Garhoud,red,2023-12,123538.0,3985,,monthly_total,ok,GGICO  Metro Station
+metro,al-garhoud,Al Garhoud,red,2023-12,340144.0,10972,,monthly_total,ok,GGICO  Metro Station
 metro,al-garhoud,Al Garhoud,red,2024-01,434787.0,14025,,monthly_total,ok,GGICO  Metro Station
 metro,al-garhoud,Al Garhoud,red,2024-02,438155.0,15109,,monthly_total,ok,GGICO  Metro Station
 metro,al-garhoud,Al Garhoud,red,2024-03,439354.0,14173,,monthly_total,ok,GGICO  Metro Station
@@ -1050,7 +1050,7 @@ metro,al-nahda,Al Nahda,green,2023-05,391857.0,12641,,monthly_total,ok,Al Nahda 
 metro,al-nahda,Al Nahda,green,2023-06,349465.0,11649,,monthly_total,ok,Al Nahda Metro Station
 metro,al-nahda,Al Nahda,green,2023-07,386264.0,12460,,monthly_total,ok,Al Nahda Metro Station
 metro,al-nahda,Al Nahda,green,2023-08,340736.0,10991,,monthly_total,ok,Al Nahda Metro Station
-metro,al-nahda,Al Nahda,green,2023-12,134438.0,4337,,monthly_total,ok,Al Nahda Metro Station
+metro,al-nahda,Al Nahda,green,2023-12,362769.0,11702,,monthly_total,ok,Al Nahda Metro Station
 metro,al-nahda,Al Nahda,green,2024-01,410812.0,13252,,monthly_total,ok,Al Nahda Metro Station
 metro,al-nahda,Al Nahda,green,2024-02,390320.0,13459,,monthly_total,ok,Al Nahda Metro Station
 metro,al-nahda,Al Nahda,green,2024-03,401178.0,12941,,monthly_total,ok,Al Nahda Metro Station
@@ -1169,7 +1169,7 @@ metro,al-qiyadah,Al Qiyadah,green,2025-02,355098.0,12682,25.0,scaled_from_days,e
 metro,al-qiyadah,Al Qiyadah,green,2025-03,364136.0,11746,28.0,scaled_from_days,estimated,Al Qiyadah Metro Station
 metro,al-qiyadah,Al Qiyadah,green,2025-04,348018.0,11601,29.0,scaled_from_days,estimated,Al Qiyadah Metro Station
 metro,al-qiyadah,Al Qiyadah,green,2025-05,381369.0,12302,28.0,scaled_from_days,estimated,Al Qiyadah Metro Station
-metro,al-qiyadah,Al Qiyadah,green,2025-06,320652.0,10688,26.0,scaled_from_days,estimated,Al Qiyadah Metro Station
+metro,al-qiyadah,Al Qiyadah,green,2025-06,334756.0,11159,26.0,scaled_from_days,estimated,Al Qiyadah Metro Station
 metro,al-qiyadah,Al Qiyadah,green,2025-07,357999.0,11548,29.0,scaled_from_days,estimated,Al Qiyadah Metro Station
 metro,al-qiyadah,Al Qiyadah,green,2025-08,352334.0,11366,24.0,scaled_from_days,estimated,Al Qiyadah Metro Station
 metro,al-qiyadah,Al Qiyadah,green,2025-09,360033.0,12001,26.0,scaled_from_days,estimated,Al Qiyadah Metro Station
@@ -1252,7 +1252,7 @@ metro,al-qusais,Al Qusais,green,2023-05,256856.0,8286,,monthly_total,ok,Al Qusai
 metro,al-qusais,Al Qusais,green,2023-06,229720.0,7657,,monthly_total,ok,Al Qusais  Metro Station
 metro,al-qusais,Al Qusais,green,2023-07,217773.0,7025,,monthly_total,ok,Al Qusais  Metro Station
 metro,al-qusais,Al Qusais,green,2023-08,228183.0,7361,,monthly_total,ok,Al Qusais  Metro Station
-metro,al-qusais,Al Qusais,green,2023-12,85575.0,2760,,monthly_total,ok,Al Qusais  Metro Station
+metro,al-qusais,Al Qusais,green,2023-12,240066.0,7744,,monthly_total,ok,Al Qusais  Metro Station
 metro,al-qusais,Al Qusais,green,2024-01,282906.0,9126,,monthly_total,ok,Al Qusais  Metro Station
 metro,al-qusais,Al Qusais,green,2024-02,273185.0,9420,,monthly_total,ok,Al Qusais  Metro Station
 metro,al-qusais,Al Qusais,green,2024-03,278985.0,9000,,monthly_total,ok,Al Qusais  Metro Station
@@ -1353,7 +1353,7 @@ metro,al-ras,Al Ras,green,2023-05,305011.0,9839,,monthly_total,ok,Al Ras Metro S
 metro,al-ras,Al Ras,green,2023-06,281290.0,9376,,monthly_total,ok,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2023-07,262268.0,8460,,monthly_total,ok,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2023-08,268048.0,8647,,monthly_total,ok,Al Ras Metro Station
-metro,al-ras,Al Ras,green,2023-12,116519.0,3759,,monthly_total,ok,Al Ras Metro Station
+metro,al-ras,Al Ras,green,2023-12,312139.0,10069,,monthly_total,ok,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2024-01,358930.0,11578,,monthly_total,ok,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2024-02,363629.0,12539,,monthly_total,ok,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2024-03,338667.0,10925,,monthly_total,ok,Al Ras Metro Station
@@ -1371,7 +1371,7 @@ metro,al-ras,Al Ras,green,2025-02,344850.0,12316,25.0,scaled_from_days,estimated
 metro,al-ras,Al Ras,green,2025-03,336123.0,10843,28.0,scaled_from_days,estimated,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2025-04,326471.0,10882,29.0,scaled_from_days,estimated,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2025-05,355233.0,11459,28.0,scaled_from_days,estimated,Al Ras Metro Station
-metro,al-ras,Al Ras,green,2025-06,291726.0,9724,26.0,scaled_from_days,estimated,Al Ras Metro Station
+metro,al-ras,Al Ras,green,2025-06,304498.0,10150,26.0,scaled_from_days,estimated,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2025-07,332837.0,10737,29.0,scaled_from_days,estimated,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2025-08,324259.0,10460,24.0,scaled_from_days,estimated,Al Ras Metro Station
 metro,al-ras,Al Ras,green,2025-09,335847.0,11195,26.0,scaled_from_days,estimated,Al Ras Metro Station
@@ -1674,7 +1674,7 @@ metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025-02,1400879.0,5003
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025-03,1314453.0,42402,28.0,scaled_from_days,estimated,Burj Khalifa/ Dubai Mall Metro Station
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025-04,1362750.0,45425,29.0,scaled_from_days,estimated,Burj Khalifa/ Dubai Mall Metro Station
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025-05,1338743.0,43185,28.0,scaled_from_days,estimated,Burj Khalifa/ Dubai Mall Metro Station
-metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025-06,1108203.0,36940,26.0,scaled_from_days,estimated,Burj Khalifa/ Dubai Mall Metro Station
+metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025-06,1149089.0,38303,26.0,scaled_from_days,estimated,Burj Khalifa/ Dubai Mall Metro Station
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025-07,1211017.0,39065,29.0,scaled_from_days,estimated,Burj Khalifa/ Dubai Mall Metro Station
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025-08,1220330.0,39366,24.0,scaled_from_days,estimated,Burj Khalifa/ Dubai Mall Metro Station
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025-09,1322491.0,44083,26.0,scaled_from_days,estimated,Burj Khalifa/ Dubai Mall Metro Station
@@ -1876,7 +1876,7 @@ metro,business-bay,Business Bay,red,2025-02,1195327.0,42690,25.0,scaled_from_day
 metro,business-bay,Business Bay,red,2025-03,1224077.0,39486,28.0,scaled_from_days,estimated,Business Bay Metro Station
 metro,business-bay,Business Bay,red,2025-04,1181530.0,39384,29.0,scaled_from_days,estimated,Business Bay Metro Station
 metro,business-bay,Business Bay,red,2025-05,1253518.0,40436,28.0,scaled_from_days,estimated,Business Bay Metro Station
-metro,business-bay,Business Bay,red,2025-06,1046597.0,34887,26.0,scaled_from_days,estimated,Business Bay Metro Station
+metro,business-bay,Business Bay,red,2025-06,1097198.0,36573,26.0,scaled_from_days,estimated,Business Bay Metro Station
 metro,business-bay,Business Bay,red,2025-07,1203662.0,38828,29.0,scaled_from_days,estimated,Business Bay Metro Station
 metro,business-bay,Business Bay,red,2025-08,1139791.0,36767,24.0,scaled_from_days,estimated,Business Bay Metro Station
 metro,business-bay,Business Bay,red,2025-09,1209670.0,40322,26.0,scaled_from_days,estimated,Business Bay Metro Station
@@ -1977,7 +1977,7 @@ metro,centrepoint,Centrepoint,red,2025-02,688148.0,24577,25.0,scaled_from_days,e
 metro,centrepoint,Centrepoint,red,2025-03,719280.0,23203,28.0,scaled_from_days,estimated,Rashidiya Metro Station
 metro,centrepoint,Centrepoint,red,2025-04,690091.0,23003,29.0,scaled_from_days,estimated,Rashidiya Metro Station
 metro,centrepoint,Centrepoint,red,2025-05,743472.0,23983,28.0,scaled_from_days,estimated,Rashidiya Metro Station
-metro,centrepoint,Centrepoint,red,2025-06,654819.0,21827,26.0,scaled_from_days,estimated,Rashidiya Metro Station
+metro,centrepoint,Centrepoint,red,2025-06,681455.0,22715,26.0,scaled_from_days,estimated,Rashidiya Metro Station
 metro,centrepoint,Centrepoint,red,2025-07,696219.0,22459,29.0,scaled_from_days,estimated,Rashidiya Metro Station
 metro,centrepoint,Centrepoint,red,2025-08,682025.0,22001,24.0,scaled_from_days,estimated,Rashidiya Metro Station
 metro,centrepoint,Centrepoint,red,2025-09,703335.0,23444,26.0,scaled_from_days,estimated,Rashidiya Metro Station
@@ -2060,7 +2060,7 @@ metro,city-centre-deira,City Centre Deira,red,2023-05,1060902.0,34223,,monthly_t
 metro,city-centre-deira,City Centre Deira,red,2023-06,1018554.0,33952,,monthly_total,ok,Deira City Centre Metro Station
 metro,city-centre-deira,City Centre Deira,red,2023-07,915202.0,29523,,monthly_total,ok,Deira City Centre Metro Station
 metro,city-centre-deira,City Centre Deira,red,2023-08,924098.0,29810,,monthly_total,ok,Deira City Centre Metro Station
-metro,city-centre-deira,City Centre Deira,red,2023-12,400436.0,12917,,monthly_total,ok,Deira City Centre Metro Station
+metro,city-centre-deira,City Centre Deira,red,2023-12,1098402.0,35432,,monthly_total,ok,Deira City Centre Metro Station
 metro,city-centre-deira,City Centre Deira,red,2024-01,1129225.0,36427,,monthly_total,ok,Deira City Centre Metro Station
 metro,city-centre-deira,City Centre Deira,red,2024-02,1111159.0,38316,,monthly_total,ok,Deira City Centre Metro Station
 metro,city-centre-deira,City Centre Deira,red,2024-03,1129468.0,36434,,monthly_total,ok,Deira City Centre Metro Station
@@ -2161,7 +2161,7 @@ metro,creek,Creek,green,2023-05,120517.0,3888,,monthly_total,ok,Creek Metro Stat
 metro,creek,Creek,green,2023-06,111864.0,3729,,monthly_total,ok,Creek Metro Station
 metro,creek,Creek,green,2023-07,102981.0,3322,,monthly_total,ok,Creek Metro Station
 metro,creek,Creek,green,2023-08,111670.0,3602,,monthly_total,ok,Creek Metro Station
-metro,creek,Creek,green,2023-12,48367.0,1560,,monthly_total,ok,Creek Metro Station
+metro,creek,Creek,green,2023-12,131023.0,4227,,monthly_total,ok,Creek Metro Station
 metro,creek,Creek,green,2024-01,146362.0,4721,,monthly_total,ok,Creek Metro Station
 metro,creek,Creek,green,2024-02,145052.0,5002,,monthly_total,ok,Creek Metro Station
 metro,creek,Creek,green,2024-03,144766.0,4670,,monthly_total,ok,Creek Metro Station
@@ -2179,7 +2179,7 @@ metro,creek,Creek,green,2025-02,165683.0,5917,25.0,scaled_from_days,estimated,Cr
 metro,creek,Creek,green,2025-03,172387.0,5561,28.0,scaled_from_days,estimated,Creek Metro Station
 metro,creek,Creek,green,2025-04,168410.0,5614,29.0,scaled_from_days,estimated,Creek Metro Station
 metro,creek,Creek,green,2025-05,176222.0,5685,28.0,scaled_from_days,estimated,Creek Metro Station
-metro,creek,Creek,green,2025-06,148798.0,4960,26.0,scaled_from_days,estimated,Creek Metro Station
+metro,creek,Creek,green,2025-06,155461.0,5182,26.0,scaled_from_days,estimated,Creek Metro Station
 metro,creek,Creek,green,2025-07,162064.0,5228,29.0,scaled_from_days,estimated,Creek Metro Station
 metro,creek,Creek,green,2025-08,164004.0,5290,24.0,scaled_from_days,estimated,Creek Metro Station
 metro,creek,Creek,green,2025-09,170928.0,5698,26.0,scaled_from_days,estimated,Creek Metro Station
@@ -2262,7 +2262,7 @@ metro,danube,Danube,red,2023-05,192245.0,6201,,monthly_total,ok,Danube Metro Sta
 metro,danube,Danube,red,2023-06,214844.0,7161,,monthly_total,ok,Danube Metro Station
 metro,danube,Danube,red,2023-07,170041.0,5485,,monthly_total,ok,Danube Metro Station
 metro,danube,Danube,red,2023-08,170840.0,5511,,monthly_total,ok,Danube Metro Station
-metro,danube,Danube,red,2023-12,92709.0,2991,,monthly_total,ok,Danube Metro Station
+metro,danube,Danube,red,2023-12,255569.0,8244,,monthly_total,ok,Danube Metro Station
 metro,danube,Danube,red,2024-01,221736.0,7153,,monthly_total,ok,Danube Metro Station
 metro,danube,Danube,red,2024-02,204095.0,7038,,monthly_total,ok,Danube Metro Station
 metro,danube,Danube,red,2024-03,215808.0,6962,,monthly_total,ok,Danube Metro Station
@@ -2551,7 +2551,7 @@ metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025-02,461831.0,164
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025-03,494708.0,15958,28.0,scaled_from_days,estimated,Dubai Airport Free Zone Metro Station
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025-04,473684.0,15789,29.0,scaled_from_days,estimated,Dubai Airport Free Zone Metro Station
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025-05,507543.0,16372,28.0,scaled_from_days,estimated,Dubai Airport Free Zone Metro Station
-metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025-06,429133.0,14304,26.0,scaled_from_days,estimated,Dubai Airport Free Zone Metro Station
+metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025-06,447862.0,14929,26.0,scaled_from_days,estimated,Dubai Airport Free Zone Metro Station
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025-07,453539.0,14630,29.0,scaled_from_days,estimated,Dubai Airport Free Zone Metro Station
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025-08,445360.0,14366,24.0,scaled_from_days,estimated,Dubai Airport Free Zone Metro Station
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025-09,473865.0,15796,26.0,scaled_from_days,estimated,Dubai Airport Free Zone Metro Station
@@ -2652,7 +2652,7 @@ metro,dubai-healthcare-city,Dubai Healthcare City,green,2025-02,285691.0,10203,2
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2025-03,298708.0,9636,28.0,scaled_from_days,estimated,Dubai Healthcare City Metro Station
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2025-04,298771.0,9959,29.0,scaled_from_days,estimated,Dubai Healthcare City Metro Station
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2025-05,303561.0,9792,28.0,scaled_from_days,estimated,Dubai Healthcare City Metro Station
-metro,dubai-healthcare-city,Dubai Healthcare City,green,2025-06,255168.0,8506,26.0,scaled_from_days,estimated,Dubai Healthcare City Metro Station
+metro,dubai-healthcare-city,Dubai Healthcare City,green,2025-06,267347.0,8912,26.0,scaled_from_days,estimated,Dubai Healthcare City Metro Station
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2025-07,291329.0,9398,29.0,scaled_from_days,estimated,Dubai Healthcare City Metro Station
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2025-08,273840.0,8834,24.0,scaled_from_days,estimated,Dubai Healthcare City Metro Station
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2025-09,288823.0,9627,26.0,scaled_from_days,estimated,Dubai Healthcare City Metro Station
@@ -2735,7 +2735,7 @@ metro,dubai-internet-city,Dubai Internet City,red,2023-05,918112.0,29617,,monthl
 metro,dubai-internet-city,Dubai Internet City,red,2023-06,780348.0,26012,,monthly_total,ok,Dubai Internet City  Metro Station
 metro,dubai-internet-city,Dubai Internet City,red,2023-07,678640.0,21892,,monthly_total,ok,Dubai Internet City  Metro Station
 metro,dubai-internet-city,Dubai Internet City,red,2023-08,702250.0,22653,,monthly_total,ok,Dubai Internet City  Metro Station
-metro,dubai-internet-city,Dubai Internet City,red,2023-12,319965.0,10321,,monthly_total,ok,Dubai Internet City  Metro Station
+metro,dubai-internet-city,Dubai Internet City,red,2023-12,910133.0,29359,,monthly_total,ok,Dubai Internet City  Metro Station
 metro,dubai-internet-city,Dubai Internet City,red,2024-01,1083908.0,34965,,monthly_total,ok,Dubai Internet City  Metro Station
 metro,dubai-internet-city,Dubai Internet City,red,2024-02,1074686.0,37058,,monthly_total,ok,Dubai Internet City  Metro Station
 metro,dubai-internet-city,Dubai Internet City,red,2024-03,1062189.0,34264,,monthly_total,ok,Dubai Internet City  Metro Station
@@ -2907,7 +2907,7 @@ metro,e-and,e&,green,2023-05,256798.0,8284,,monthly_total,ok,Etisalat Metro Stat
 metro,e-and,e&,green,2023-06,256211.0,8540,,monthly_total,ok,Etisalat Metro Station
 metro,e-and,e&,green,2023-07,226517.0,7307,,monthly_total,ok,Etisalat Metro Station
 metro,e-and,e&,green,2023-08,233624.0,7536,,monthly_total,ok,Etisalat Metro Station
-metro,e-and,e&,green,2023-12,105501.0,3403,,monthly_total,ok,Etisalat Metro Station
+metro,e-and,e&,green,2023-12,295100.0,9519,,monthly_total,ok,Etisalat Metro Station
 metro,e-and,e&,green,2024-01,301393.0,9722,,monthly_total,ok,Etisalat Metro Station
 metro,e-and,e&,green,2024-02,287420.0,9911,,monthly_total,ok,Etisalat Metro Station
 metro,e-and,e&,green,2024-03,300400.0,9690,,monthly_total,ok,Etisalat Metro Station
@@ -2925,7 +2925,7 @@ metro,e-and,e&,green,2025-02,316761.0,11313,25.0,scaled_from_days,estimated,Etis
 metro,e-and,e&,green,2025-03,358620.0,11568,28.0,scaled_from_days,estimated,Etisalat Metro Station
 metro,e-and,e&,green,2025-04,330899.0,11030,29.0,scaled_from_days,estimated,Etisalat Metro Station
 metro,e-and,e&,green,2025-05,351191.0,11329,28.0,scaled_from_days,estimated,Etisalat Metro Station
-metro,e-and,e&,green,2025-06,324629.0,10821,26.0,scaled_from_days,estimated,Etisalat Metro Station
+metro,e-and,e&,green,2025-06,337257.0,11242,26.0,scaled_from_days,estimated,Etisalat Metro Station
 metro,e-and,e&,green,2025-07,329651.0,10634,29.0,scaled_from_days,estimated,Etisalat Metro Station
 metro,e-and,e&,green,2025-08,330155.0,10650,24.0,scaled_from_days,estimated,Etisalat Metro Station
 metro,e-and,e&,green,2025-09,338183.0,11273,26.0,scaled_from_days,estimated,Etisalat Metro Station
@@ -3311,7 +3311,7 @@ metro,equiti,Equiti,red,2023-05,476684.0,15377,,monthly_total,ok,First Abu Dhabi
 metro,equiti,Equiti,red,2023-06,430371.0,14346,,monthly_total,ok,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2023-07,382370.0,12335,,monthly_total,ok,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2023-08,407122.0,13133,,monthly_total,ok,First Abu Dhabi Bank Metro Station
-metro,equiti,Equiti,red,2023-12,156235.0,5040,,monthly_total,ok,First Abu Dhabi Bank Metro Station
+metro,equiti,Equiti,red,2023-12,452676.0,14602,,monthly_total,ok,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2024-01,534574.0,17244,,monthly_total,ok,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2024-02,521507.0,17983,,monthly_total,ok,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2024-03,526896.0,16997,,monthly_total,ok,First Abu Dhabi Bank Metro Station
@@ -3329,7 +3329,7 @@ metro,equiti,Equiti,red,2025-02,517705.0,18489,25.0,scaled_from_days,estimated,F
 metro,equiti,Equiti,red,2025-03,551500.0,17790,28.0,scaled_from_days,estimated,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2025-04,519796.0,17327,29.0,scaled_from_days,estimated,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2025-05,576229.0,18588,28.0,scaled_from_days,estimated,First Abu Dhabi Bank Metro Station
-metro,equiti,Equiti,red,2025-06,491887.0,16396,26.0,scaled_from_days,estimated,First Abu Dhabi Bank Metro Station
+metro,equiti,Equiti,red,2025-06,512206.0,17074,26.0,scaled_from_days,estimated,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2025-07,550208.0,17749,29.0,scaled_from_days,estimated,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2025-08,535820.0,17284,24.0,scaled_from_days,estimated,First Abu Dhabi Bank Metro Station
 metro,equiti,Equiti,red,2025-09,550630.0,18354,26.0,scaled_from_days,estimated,First Abu Dhabi Bank Metro Station
@@ -3485,7 +3485,7 @@ metro,financial-centre,Financial Centre,red,2023-05,548110.0,17681,,monthly_tota
 metro,financial-centre,Financial Centre,red,2023-06,468394.0,15613,,monthly_total,ok,Financial Centre Metro Station
 metro,financial-centre,Financial Centre,red,2023-07,456819.0,14736,,monthly_total,ok,Financial Centre Metro Station
 metro,financial-centre,Financial Centre,red,2023-08,460864.0,14867,,monthly_total,ok,Financial Centre Metro Station
-metro,financial-centre,Financial Centre,red,2023-12,184373.0,5948,,monthly_total,ok,Financial Centre Metro Station
+metro,financial-centre,Financial Centre,red,2023-12,510802.0,16477,,monthly_total,ok,Financial Centre Metro Station
 metro,financial-centre,Financial Centre,red,2024-01,604649.0,19505,,monthly_total,ok,Financial Centre Metro Station
 metro,financial-centre,Financial Centre,red,2024-02,609135.0,21005,,monthly_total,ok,Financial Centre Metro Station
 metro,financial-centre,Financial Centre,red,2024-03,582565.0,18792,,monthly_total,ok,Financial Centre Metro Station
@@ -3705,7 +3705,7 @@ metro,gold-souq,Gold Souq,green,2025-02,482246.0,17223,25.0,scaled_from_days,est
 metro,gold-souq,Gold Souq,green,2025-03,518255.0,16718,28.0,scaled_from_days,estimated,Gold Souq Metro Station
 metro,gold-souq,Gold Souq,green,2025-04,476686.0,15890,29.0,scaled_from_days,estimated,Gold Souq Metro Station
 metro,gold-souq,Gold Souq,green,2025-05,521151.0,16811,28.0,scaled_from_days,estimated,Gold Souq Metro Station
-metro,gold-souq,Gold Souq,green,2025-06,446459.0,14882,26.0,scaled_from_days,estimated,Gold Souq Metro Station
+metro,gold-souq,Gold Souq,green,2025-06,464114.0,15470,26.0,scaled_from_days,estimated,Gold Souq Metro Station
 metro,gold-souq,Gold Souq,green,2025-07,487345.0,15721,29.0,scaled_from_days,estimated,Gold Souq Metro Station
 metro,gold-souq,Gold Souq,green,2025-08,485093.0,15648,24.0,scaled_from_days,estimated,Gold Souq Metro Station
 metro,gold-souq,Gold Souq,green,2025-09,484845.0,16162,26.0,scaled_from_days,estimated,Gold Souq Metro Station
@@ -3788,7 +3788,7 @@ metro,ibn-battuta,Ibn Battuta,red,2023-05,323694.0,10442,,monthly_total,ok,Ibn B
 metro,ibn-battuta,Ibn Battuta,red,2023-06,342837.0,11428,,monthly_total,ok,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2023-07,280901.0,9061,,monthly_total,ok,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2023-08,276863.0,8931,,monthly_total,ok,Ibn Battuta Metro Station
-metro,ibn-battuta,Ibn Battuta,red,2023-12,139260.0,4492,,monthly_total,ok,Ibn Battuta Metro Station
+metro,ibn-battuta,Ibn Battuta,red,2023-12,388883.0,12545,,monthly_total,ok,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2024-01,360603.0,11632,,monthly_total,ok,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2024-02,344800.0,11890,,monthly_total,ok,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2024-03,358812.0,11575,,monthly_total,ok,Ibn Battuta Metro Station
@@ -3806,7 +3806,7 @@ metro,ibn-battuta,Ibn Battuta,red,2025-02,335779.0,11992,25.0,scaled_from_days,e
 metro,ibn-battuta,Ibn Battuta,red,2025-03,411149.0,13263,28.0,scaled_from_days,estimated,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2025-04,352401.0,11747,29.0,scaled_from_days,estimated,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2025-05,362861.0,11705,28.0,scaled_from_days,estimated,Ibn Battuta Metro Station
-metro,ibn-battuta,Ibn Battuta,red,2025-06,372303.0,12410,26.0,scaled_from_days,estimated,Ibn Battuta Metro Station
+metro,ibn-battuta,Ibn Battuta,red,2025-06,383905.0,12797,26.0,scaled_from_days,estimated,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2025-07,340911.0,10997,29.0,scaled_from_days,estimated,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2025-08,345818.0,11155,24.0,scaled_from_days,estimated,Ibn Battuta Metro Station
 metro,ibn-battuta,Ibn Battuta,red,2025-09,351414.0,11714,26.0,scaled_from_days,estimated,Ibn Battuta Metro Station
@@ -3907,7 +3907,7 @@ metro,insurancemarket,InsuranceMarket,red,2025-02,532517.0,19018,25.0,scaled_fro
 metro,insurancemarket,InsuranceMarket,red,2025-03,554376.0,17883,28.0,scaled_from_days,estimated,Mashreq Metro Station
 metro,insurancemarket,InsuranceMarket,red,2025-04,517953.0,17265,29.0,scaled_from_days,estimated,Mashreq Metro Station
 metro,insurancemarket,InsuranceMarket,red,2025-05,554662.0,17892,28.0,scaled_from_days,estimated,Mashreq Metro Station
-metro,insurancemarket,InsuranceMarket,red,2025-06,467933.0,15598,26.0,scaled_from_days,estimated,Mashreq Metro Station
+metro,insurancemarket,InsuranceMarket,red,2025-06,487929.0,16264,26.0,scaled_from_days,estimated,Mashreq Metro Station
 metro,insurancemarket,InsuranceMarket,red,2025-07,504339.0,16269,29.0,scaled_from_days,estimated,Mashreq Metro Station
 metro,insurancemarket,InsuranceMarket,red,2025-08,503196.0,16232,24.0,scaled_from_days,estimated,Mashreq Metro Station
 metro,insurancemarket,InsuranceMarket,red,2025-09,544343.0,18145,26.0,scaled_from_days,estimated,Mashreq Metro Station
@@ -3963,7 +3963,7 @@ metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2023-05,27233.0,878,,month
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2023-06,24126.0,804,,monthly_total,ok,Jumeirah Golf Estates Metro Station
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2023-07,19747.0,637,,monthly_total,ok,Jumeirah Golf Estates Metro Station
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2023-08,21115.0,681,,monthly_total,ok,Jumeirah Golf Estates Metro Station
-metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2023-12,10219.0,330,,monthly_total,ok,Jumeirah Golf Estates Metro Station
+metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2023-12,32927.0,1062,,monthly_total,ok,Jumeirah Golf Estates Metro Station
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2024-01,36359.0,1173,,monthly_total,ok,Jumeirah Golf Estates Metro Station
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2024-02,37012.0,1276,,monthly_total,ok,Jumeirah Golf Estates Metro Station
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2024-03,37386.0,1206,,monthly_total,ok,Jumeirah Golf Estates Metro Station
@@ -4165,7 +4165,7 @@ metro,mall-of-the-emirates,Mall of the Emirates,red,2023-05,1183285.0,38170,,mon
 metro,mall-of-the-emirates,Mall of the Emirates,red,2023-06,1116951.0,37232,,monthly_total,ok,Mall of the Emirates Metro Station
 metro,mall-of-the-emirates,Mall of the Emirates,red,2023-07,958614.0,30923,,monthly_total,ok,Mall of the Emirates Metro Station
 metro,mall-of-the-emirates,Mall of the Emirates,red,2023-08,948300.0,30590,,monthly_total,ok,Mall of the Emirates Metro Station
-metro,mall-of-the-emirates,Mall of the Emirates,red,2023-12,481950.0,15547,,monthly_total,ok,Mall of the Emirates Metro Station
+metro,mall-of-the-emirates,Mall of the Emirates,red,2023-12,1295093.0,41777,,monthly_total,ok,Mall of the Emirates Metro Station
 metro,mall-of-the-emirates,Mall of the Emirates,red,2024-01,1314367.0,42399,,monthly_total,ok,Mall of the Emirates Metro Station
 metro,mall-of-the-emirates,Mall of the Emirates,red,2024-02,1285014.0,44311,,monthly_total,ok,Mall of the Emirates Metro Station
 metro,mall-of-the-emirates,Mall of the Emirates,red,2024-03,1302524.0,42017,,monthly_total,ok,Mall of the Emirates Metro Station
@@ -4266,7 +4266,7 @@ metro,max,Max,red,2023-05,478240.0,15427,,monthly_total,ok,Al Jafiliya Metro Sta
 metro,max,Max,red,2023-06,436339.0,14545,,monthly_total,ok,Al Jafiliya Metro Station
 metro,max,Max,red,2023-07,413911.0,13352,,monthly_total,ok,Al Jafiliya Metro Station
 metro,max,Max,red,2023-08,425743.0,13734,,monthly_total,ok,Al Jafiliya Metro Station
-metro,max,Max,red,2023-12,203602.0,6568,,monthly_total,ok,Al Jafiliya Metro Station
+metro,max,Max,red,2023-12,543781.0,17541,,monthly_total,ok,Al Jafiliya Metro Station
 metro,max,Max,red,2024-01,572481.0,18467,,monthly_total,ok,Al Jafiliya Metro Station
 metro,max,Max,red,2024-02,562217.0,19387,,monthly_total,ok,Al Jafiliya Metro Station
 metro,max,Max,red,2024-03,574037.0,18517,,monthly_total,ok,Al Jafiliya Metro Station
@@ -4284,7 +4284,7 @@ metro,max,Max,red,2025-02,552609.0,19736,25.0,scaled_from_days,estimated,Al Jafi
 metro,max,Max,red,2025-03,589161.0,19005,28.0,scaled_from_days,estimated,Al Jafiliya Metro Station
 metro,max,Max,red,2025-04,543738.0,18125,29.0,scaled_from_days,estimated,Al Jafiliya Metro Station
 metro,max,Max,red,2025-05,541638.0,17472,28.0,scaled_from_days,estimated,Al Jafiliya Metro Station
-metro,max,Max,red,2025-06,470460.0,15682,26.0,scaled_from_days,estimated,Al Jafiliya Metro Station
+metro,max,Max,red,2025-06,489672.0,16322,26.0,scaled_from_days,estimated,Al Jafiliya Metro Station
 metro,max,Max,red,2025-07,508692.0,16409,29.0,scaled_from_days,estimated,Al Jafiliya Metro Station
 metro,max,Max,red,2025-08,494331.0,15946,24.0,scaled_from_days,estimated,Al Jafiliya Metro Station
 metro,max,Max,red,2025-09,521236.0,17375,26.0,scaled_from_days,estimated,Al Jafiliya Metro Station
@@ -4342,7 +4342,7 @@ metro,national-paints,National Paints,red,2023-05,53713.0,1733,,monthly_total,ok
 metro,national-paints,National Paints,red,2023-06,50084.0,1669,,monthly_total,ok,Jabal Ali Metro Station
 metro,national-paints,National Paints,red,2023-07,42791.0,1380,,monthly_total,ok,Jabal Ali Metro Station
 metro,national-paints,National Paints,red,2023-08,45853.0,1479,,monthly_total,ok,Jabal Ali Metro Station
-metro,national-paints,National Paints,red,2023-12,21141.0,682,,monthly_total,ok,Jabal Ali Metro Station
+metro,national-paints,National Paints,red,2023-12,60748.0,1960,,monthly_total,ok,Jabal Ali Metro Station
 metro,national-paints,National Paints,red,2024-01,66145.0,2134,,monthly_total,ok,Jabal Ali Metro Station
 metro,national-paints,National Paints,red,2024-02,63459.0,2188,,monthly_total,ok,Jabal Ali Metro Station
 metro,national-paints,National Paints,red,2024-03,67803.0,2187,,monthly_total,ok,Jabal Ali Metro Station
@@ -4461,7 +4461,7 @@ metro,oud-metha,Oud Metha,green,2025-02,691100.0,24682,25.0,scaled_from_days,est
 metro,oud-metha,Oud Metha,green,2025-03,744955.0,24031,28.0,scaled_from_days,estimated,Oud Metha Metro Station
 metro,oud-metha,Oud Metha,green,2025-04,790670.0,26356,29.0,scaled_from_days,estimated,Oud Metha Metro Station
 metro,oud-metha,Oud Metha,green,2025-05,719104.0,23197,28.0,scaled_from_days,estimated,Oud Metha Metro Station
-metro,oud-metha,Oud Metha,green,2025-06,641443.0,21381,26.0,scaled_from_days,estimated,Oud Metha Metro Station
+metro,oud-metha,Oud Metha,green,2025-06,664224.0,22141,26.0,scaled_from_days,estimated,Oud Metha Metro Station
 metro,oud-metha,Oud Metha,green,2025-07,642076.0,20712,29.0,scaled_from_days,estimated,Oud Metha Metro Station
 metro,oud-metha,Oud Metha,green,2025-08,669294.0,21590,24.0,scaled_from_days,estimated,Oud Metha Metro Station
 metro,oud-metha,Oud Metha,green,2025-09,731626.0,24388,26.0,scaled_from_days,estimated,Oud Metha Metro Station
@@ -4544,7 +4544,7 @@ metro,salah-al-din,Salah Al Din,green,2023-05,644346.0,20785,,monthly_total,ok,S
 metro,salah-al-din,Salah Al Din,green,2023-06,617822.0,20594,,monthly_total,ok,Salah Al Din Metro Station
 metro,salah-al-din,Salah Al Din,green,2023-07,585338.0,18882,,monthly_total,ok,Salah Al Din Metro Station
 metro,salah-al-din,Salah Al Din,green,2023-08,595167.0,19199,,monthly_total,ok,Salah Al Din Metro Station
-metro,salah-al-din,Salah Al Din,green,2023-12,235457.0,7595,,monthly_total,ok,Salah Al Din Metro Station
+metro,salah-al-din,Salah Al Din,green,2023-12,655476.0,21144,,monthly_total,ok,Salah Al Din Metro Station
 metro,salah-al-din,Salah Al Din,green,2024-01,697737.0,22508,,monthly_total,ok,Salah Al Din Metro Station
 metro,salah-al-din,Salah Al Din,green,2024-02,680799.0,23476,,monthly_total,ok,Salah Al Din Metro Station
 metro,salah-al-din,Salah Al Din,green,2024-03,703225.0,22685,,monthly_total,ok,Salah Al Din Metro Station
@@ -4663,7 +4663,7 @@ metro,sharaf-dg,Sharaf DG,green,2025-02,1034727.0,36955,25.0,scaled_from_days,es
 metro,sharaf-dg,Sharaf DG,green,2025-03,1122552.0,36211,28.0,scaled_from_days,estimated,Al Fahidi  Metro Station
 metro,sharaf-dg,Sharaf DG,green,2025-04,1064182.0,35473,29.0,scaled_from_days,estimated,Al Fahidi  Metro Station
 metro,sharaf-dg,Sharaf DG,green,2025-05,1137557.0,36695,28.0,scaled_from_days,estimated,Al Fahidi  Metro Station
-metro,sharaf-dg,Sharaf DG,green,2025-06,1019803.0,33993,26.0,scaled_from_days,estimated,Al Fahidi  Metro Station
+metro,sharaf-dg,Sharaf DG,green,2025-06,1062563.0,35419,26.0,scaled_from_days,estimated,Al Fahidi  Metro Station
 metro,sharaf-dg,Sharaf DG,green,2025-07,1142495.0,36855,29.0,scaled_from_days,estimated,Al Fahidi  Metro Station
 metro,sharaf-dg,Sharaf DG,green,2025-08,1105335.0,35656,24.0,scaled_from_days,estimated,Al Fahidi  Metro Station
 metro,sharaf-dg,Sharaf DG,green,2025-09,1110607.0,37020,26.0,scaled_from_days,estimated,Al Fahidi  Metro Station
@@ -4746,7 +4746,7 @@ metro,sobha-realty,Sobha Realty,red,2023-05,720806.0,23252,,monthly_total,ok,DAM
 metro,sobha-realty,Sobha Realty,red,2023-06,622644.0,20755,,monthly_total,ok,DAMAC Properties Metro Station
 metro,sobha-realty,Sobha Realty,red,2023-07,538227.0,17362,,monthly_total,ok,DAMAC Properties Metro Station
 metro,sobha-realty,Sobha Realty,red,2023-08,561430.0,18111,,monthly_total,ok,DAMAC Properties Metro Station
-metro,sobha-realty,Sobha Realty,red,2023-12,252070.0,8131,,monthly_total,ok,DAMAC Properties Metro Station
+metro,sobha-realty,Sobha Realty,red,2023-12,714236.0,23040,,monthly_total,ok,DAMAC Properties Metro Station
 metro,sobha-realty,Sobha Realty,red,2024-01,811135.0,26166,,monthly_total,ok,DAMAC Properties Metro Station
 metro,sobha-realty,Sobha Realty,red,2024-02,805840.0,27788,,monthly_total,ok,DAMAC Properties Metro Station
 metro,sobha-realty,Sobha Realty,red,2024-03,796314.0,25688,,monthly_total,ok,DAMAC Properties Metro Station
@@ -4918,7 +4918,7 @@ metro,the-gardens,The Gardens,red,2023-05,326127.0,10520,,monthly_total,ok,The G
 metro,the-gardens,The Gardens,red,2023-06,294200.0,9807,,monthly_total,ok,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2023-07,266094.0,8584,,monthly_total,ok,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2023-08,277356.0,8947,,monthly_total,ok,The Gardens Metro Station
-metro,the-gardens,The Gardens,red,2023-12,120174.0,3877,,monthly_total,ok,The Gardens Metro Station
+metro,the-gardens,The Gardens,red,2023-12,327152.0,10553,,monthly_total,ok,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2024-01,356997.0,11516,,monthly_total,ok,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2024-02,346177.0,11937,,monthly_total,ok,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2024-03,362307.0,11687,,monthly_total,ok,The Gardens Metro Station
@@ -4936,7 +4936,7 @@ metro,the-gardens,The Gardens,red,2025-02,300738.0,10741,25.0,scaled_from_days,e
 metro,the-gardens,The Gardens,red,2025-03,331180.0,10683,28.0,scaled_from_days,estimated,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2025-04,308107.0,10270,29.0,scaled_from_days,estimated,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2025-05,327281.0,10557,28.0,scaled_from_days,estimated,The Gardens Metro Station
-metro,the-gardens,The Gardens,red,2025-06,285044.0,9501,26.0,scaled_from_days,estimated,The Gardens Metro Station
+metro,the-gardens,The Gardens,red,2025-06,297367.0,9912,26.0,scaled_from_days,estimated,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2025-07,313762.0,10121,29.0,scaled_from_days,estimated,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2025-08,304443.0,9821,24.0,scaled_from_days,estimated,The Gardens Metro Station
 metro,the-gardens,The Gardens,red,2025-09,314221.0,10474,26.0,scaled_from_days,estimated,The Gardens Metro Station
@@ -5120,7 +5120,7 @@ metro,world-trade-centre,World Trade Centre,red,2023-05,595724.0,19217,,monthly_
 metro,world-trade-centre,World Trade Centre,red,2023-06,493226.0,16441,,monthly_total,ok,World Trade Centre Metro Station
 metro,world-trade-centre,World Trade Centre,red,2023-07,515097.0,16616,,monthly_total,ok,World Trade Centre Metro Station
 metro,world-trade-centre,World Trade Centre,red,2023-08,472671.0,15247,,monthly_total,ok,World Trade Centre Metro Station
-metro,world-trade-centre,World Trade Centre,red,2023-12,200640.0,6472,,monthly_total,ok,World Trade Centre Metro Station
+metro,world-trade-centre,World Trade Centre,red,2023-12,593092.0,19132,,monthly_total,ok,World Trade Centre Metro Station
 metro,world-trade-centre,World Trade Centre,red,2024-01,642170.0,20715,,monthly_total,ok,World Trade Centre Metro Station
 metro,world-trade-centre,World Trade Centre,red,2024-02,662559.0,22847,,monthly_total,ok,World Trade Centre Metro Station
 metro,world-trade-centre,World Trade Centre,red,2024-03,600266.0,19363,,monthly_total,ok,World Trade Centre Metro Station
@@ -5200,7 +5200,7 @@ tram,tram-al-sufouh,Al Sufouh,tram,2021-08,864.0,28,,monthly_total,implausible_i
 tram,tram-al-sufouh,Al Sufouh,tram,2021-09,105.0,4,,monthly_total,implausible_in_source,Al Sufouh
 tram,tram-al-sufouh,Al Sufouh,tram,2021-10,478.0,15,,monthly_total,implausible_in_source,Al Sufouh
 tram,tram-al-sufouh,Al Sufouh,tram,2021-11,64.0,2,,monthly_total,implausible_in_source,Al Sufouh
-tram,tram-al-sufouh,Al Sufouh,tram,2021-12,363.0,12,,monthly_total,implausible_in_source,Al Sufouh
+tram,tram-al-sufouh,Al Sufouh,tram,2021-12,685.0,22,,monthly_total,implausible_in_source,Al Sufouh
 tram,tram-al-sufouh,Al Sufouh,tram,2022-01,366.0,12,,monthly_total,implausible_in_source,Al Sufouh
 tram,tram-al-sufouh,Al Sufouh,tram,2022-02,118.0,4,,monthly_total,implausible_in_source,Al Sufouh
 tram,tram-al-sufouh,Al Sufouh,tram,2022-03,535.0,17,,monthly_total,implausible_in_source,Al Sufouh
@@ -5249,7 +5249,8 @@ tram,tram-al-sufouh,Al Sufouh,tram,2026-07,1043.0,34,29.0,scaled_from_days,impla
 tram,tram-al-sufouh,Al Sufouh,tram,2026-08,1168.0,38,26.0,scaled_from_days,implausible_in_source,Al Sufouh
 tram,tram-al-sufouh,Al Sufouh,tram,2026-09,1047.0,35,27.0,scaled_from_days,implausible_in_source,Al Sufouh
 tram,tram-al-sufouh,Al Sufouh,tram,2026-10,1307.0,42,30.0,scaled_from_days,implausible_in_source,Al Sufouh
-tram,tram-al-sufouh,Al Sufouh,tram,2026-11,1220.0,41,15.0,scaled_from_days,implausible_in_source,Al Sufouh
+tram,tram-al-sufouh,Al Sufouh,tram,2026-11,1119.0,37,20.0,scaled_from_days,implausible_in_source,Al Sufouh
+tram,tram-al-sufouh,Al Sufouh,tram,2026-12,1356.0,44,16.0,scaled_from_days,implausible_in_source,Al Sufouh
 tram,tram-dubai-marina,Dubai Marina,tram,2018-01,195021.0,6291,,monthly_total,ok,Dubai Marina
 tram,tram-dubai-marina,Dubai Marina,tram,2018-02,178680.0,6381,,monthly_total,ok,Dubai Marina
 tram,tram-dubai-marina,Dubai Marina,tram,2018-03,192425.0,6207,,monthly_total,ok,Dubai Marina
@@ -5297,7 +5298,7 @@ tram,tram-dubai-marina,Dubai Marina,tram,2021-08,15238.0,492,,monthly_total,impl
 tram,tram-dubai-marina,Dubai Marina,tram,2021-09,2165.0,72,,monthly_total,implausible_in_source,Dubai Marina
 tram,tram-dubai-marina,Dubai Marina,tram,2021-10,6474.0,209,,monthly_total,implausible_in_source,Dubai Marina
 tram,tram-dubai-marina,Dubai Marina,tram,2021-11,1080.0,36,,monthly_total,implausible_in_source,Dubai Marina
-tram,tram-dubai-marina,Dubai Marina,tram,2021-12,4076.0,131,,monthly_total,implausible_in_source,Dubai Marina
+tram,tram-dubai-marina,Dubai Marina,tram,2021-12,7597.0,245,,monthly_total,implausible_in_source,Dubai Marina
 tram,tram-dubai-marina,Dubai Marina,tram,2022-01,4363.0,141,,monthly_total,implausible_in_source,Dubai Marina
 tram,tram-dubai-marina,Dubai Marina,tram,2022-02,1349.0,48,,monthly_total,implausible_in_source,Dubai Marina
 tram,tram-dubai-marina,Dubai Marina,tram,2022-03,5509.0,178,,monthly_total,implausible_in_source,Dubai Marina
@@ -5346,7 +5347,8 @@ tram,tram-dubai-marina,Dubai Marina,tram,2026-07,26663.0,860,29.0,scaled_from_da
 tram,tram-dubai-marina,Dubai Marina,tram,2026-08,26034.0,840,26.0,scaled_from_days,implausible_in_source,Dubai Marina
 tram,tram-dubai-marina,Dubai Marina,tram,2026-09,29162.0,972,27.0,scaled_from_days,implausible_in_source,Dubai Marina
 tram,tram-dubai-marina,Dubai Marina,tram,2026-10,31947.0,1031,30.0,scaled_from_days,implausible_in_source,Dubai Marina
-tram,tram-dubai-marina,Dubai Marina,tram,2026-11,31914.0,1064,15.0,scaled_from_days,implausible_in_source,Dubai Marina
+tram,tram-dubai-marina,Dubai Marina,tram,2026-11,31372.0,1046,20.0,scaled_from_days,implausible_in_source,Dubai Marina
+tram,tram-dubai-marina,Dubai Marina,tram,2026-12,30655.0,989,16.0,scaled_from_days,implausible_in_source,Dubai Marina
 tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2018-01,28026.0,904,,monthly_total,ok,Dubai Marina Mall
 tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2018-02,23917.0,854,,monthly_total,ok,Dubai Marina Mall
 tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2018-03,26971.0,870,,monthly_total,ok,Dubai Marina Mall
@@ -5443,7 +5445,8 @@ tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2026-07,4661.0,150,29.0,scale
 tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2026-08,4834.0,156,26.0,scaled_from_days,implausible_in_source,Dubai Marina Mall
 tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2026-09,5017.0,167,27.0,scaled_from_days,implausible_in_source,Dubai Marina Mall
 tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2026-10,5765.0,186,30.0,scaled_from_days,implausible_in_source,Dubai Marina Mall
-tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2026-11,5172.0,172,15.0,scaled_from_days,implausible_in_source,Dubai Marina Mall
+tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2026-11,5130.0,171,20.0,scaled_from_days,implausible_in_source,Dubai Marina Mall
+tram,tram-dubai-marina-mall,Dubai Marina Mall,tram,2026-12,4788.0,154,16.0,scaled_from_days,implausible_in_source,Dubai Marina Mall
 tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2018-01,66423.0,2143,,monthly_total,ok,Jumeirah Beach Residence 1
 tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2018-02,61057.0,2181,,monthly_total,ok,Jumeirah Beach Residence 1
 tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2018-03,67310.0,2171,,monthly_total,ok,Jumeirah Beach Residence 1
@@ -5540,7 +5543,8 @@ tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2026-07,12091.0,390,29.0,scaled_
 tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2026-08,12594.0,406,26.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 1
 tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2026-09,13067.0,436,27.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 1
 tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2026-10,14133.0,456,30.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 1
-tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2026-11,14632.0,488,15.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 1
+tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2026-11,14344.0,478,20.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 1
+tram,tram-jbr-1,Jumeirah Beach Residence 1,tram,2026-12,14157.0,457,16.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 1
 tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2018-01,59674.0,1925,,monthly_total,ok,Jumeirah Beach Residence 2
 tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2018-02,53676.0,1917,,monthly_total,ok,Jumeirah Beach Residence 2
 tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2018-03,58883.0,1899,,monthly_total,ok,Jumeirah Beach Residence 2
@@ -5637,7 +5641,8 @@ tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2026-07,9812.0,317,29.0,scaled_f
 tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2026-08,9766.0,315,26.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 2
 tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2026-09,10551.0,352,27.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 2
 tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2026-10,12313.0,397,30.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 2
-tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2026-11,12570.0,419,15.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 2
+tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2026-11,12388.0,413,20.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 2
+tram,tram-jbr-2,Jumeirah Beach Residence 2,tram,2026-12,13566.0,438,16.0,scaled_from_days,implausible_in_source,Jumeirah Beach Residence 2
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2018-01,53256.0,1718,,monthly_total,ok,Jumeirah Lakes Towers
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2018-02,49102.0,1754,,monthly_total,ok,Jumeirah Lakes Towers
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2018-03,54332.0,1753,,monthly_total,ok,Jumeirah Lakes Towers
@@ -5685,7 +5690,7 @@ tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2021-08,3616.0,117,,m
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2021-09,575.0,19,,monthly_total,implausible_in_source,Jumeirah Lakes Towers
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2021-10,1901.0,61,,monthly_total,implausible_in_source,Jumeirah Lakes Towers
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2021-11,309.0,10,,monthly_total,implausible_in_source,Jumeirah Lakes Towers
-tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2021-12,1197.0,39,,monthly_total,implausible_in_source,Jumeirah Lakes Towers
+tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2021-12,2154.0,69,,monthly_total,implausible_in_source,Jumeirah Lakes Towers
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2022-01,1092.0,35,,monthly_total,implausible_in_source,Jumeirah Lakes Towers
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2022-02,318.0,11,,monthly_total,implausible_in_source,Jumeirah Lakes Towers
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2022-03,1708.0,55,,monthly_total,implausible_in_source,Jumeirah Lakes Towers
@@ -5734,7 +5739,8 @@ tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2026-07,5478.0,177,29
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2026-08,5599.0,181,26.0,scaled_from_days,implausible_in_source,Jumeirah Lakes Towers
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2026-09,5793.0,193,27.0,scaled_from_days,implausible_in_source,Jumeirah Lakes Towers
 tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2026-10,6540.0,211,30.0,scaled_from_days,implausible_in_source,Jumeirah Lakes Towers
-tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2026-11,6098.0,203,15.0,scaled_from_days,implausible_in_source,Jumeirah Lakes Towers
+tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2026-11,5931.0,198,20.0,scaled_from_days,implausible_in_source,Jumeirah Lakes Towers
+tram,tram-jumeirah-lakes-towers,Jumeirah Lakes Towers,tram,2026-12,5940.0,192,16.0,scaled_from_days,implausible_in_source,Jumeirah Lakes Towers
 tram,tram-knowledge-village,Knowledge Village,tram,2018-01,14903.0,481,,monthly_total,ok,Knowledge Village
 tram,tram-knowledge-village,Knowledge Village,tram,2018-02,16100.0,575,,monthly_total,ok,Knowledge Village
 tram,tram-knowledge-village,Knowledge Village,tram,2018-03,16180.0,522,,monthly_total,ok,Knowledge Village
@@ -5831,7 +5837,8 @@ tram,tram-knowledge-village,Knowledge Village,tram,2026-07,1267.0,41,29.0,scaled
 tram,tram-knowledge-village,Knowledge Village,tram,2026-08,1040.0,34,26.0,scaled_from_days,implausible_in_source,Knowledge Village
 tram,tram-knowledge-village,Knowledge Village,tram,2026-09,2139.0,71,27.0,scaled_from_days,implausible_in_source,Knowledge Village
 tram,tram-knowledge-village,Knowledge Village,tram,2026-10,2998.0,97,30.0,scaled_from_days,implausible_in_source,Knowledge Village
-tram,tram-knowledge-village,Knowledge Village,tram,2026-11,3020.0,101,15.0,scaled_from_days,implausible_in_source,Knowledge Village
+tram,tram-knowledge-village,Knowledge Village,tram,2026-11,2832.0,94,20.0,scaled_from_days,implausible_in_source,Knowledge Village
+tram,tram-knowledge-village,Knowledge Village,tram,2026-12,1755.0,57,16.0,scaled_from_days,implausible_in_source,Knowledge Village
 tram,tram-marina-towers,Marina Towers,tram,2018-01,41921.0,1352,,monthly_total,ok,Marina Towers
 tram,tram-marina-towers,Marina Towers,tram,2018-02,39514.0,1411,,monthly_total,ok,Marina Towers
 tram,tram-marina-towers,Marina Towers,tram,2018-03,41950.0,1353,,monthly_total,ok,Marina Towers
@@ -5928,7 +5935,8 @@ tram,tram-marina-towers,Marina Towers,tram,2026-07,5609.0,181,29.0,scaled_from_d
 tram,tram-marina-towers,Marina Towers,tram,2026-08,5229.0,169,26.0,scaled_from_days,implausible_in_source,Marina Towers
 tram,tram-marina-towers,Marina Towers,tram,2026-09,5664.0,189,27.0,scaled_from_days,implausible_in_source,Marina Towers
 tram,tram-marina-towers,Marina Towers,tram,2026-10,5869.0,189,30.0,scaled_from_days,implausible_in_source,Marina Towers
-tram,tram-marina-towers,Marina Towers,tram,2026-11,6304.0,210,15.0,scaled_from_days,implausible_in_source,Marina Towers
+tram,tram-marina-towers,Marina Towers,tram,2026-11,6147.0,205,20.0,scaled_from_days,implausible_in_source,Marina Towers
+tram,tram-marina-towers,Marina Towers,tram,2026-12,6122.0,198,16.0,scaled_from_days,implausible_in_source,Marina Towers
 tram,tram-media-city,Media City,tram,2018-01,9777.0,315,,monthly_total,ok,Media City
 tram,tram-media-city,Media City,tram,2018-02,8815.0,315,,monthly_total,ok,Media City
 tram,tram-media-city,Media City,tram,2018-03,9197.0,297,,monthly_total,ok,Media City
@@ -5976,7 +5984,7 @@ tram,tram-media-city,Media City,tram,2021-08,582.0,19,,monthly_total,implausible
 tram,tram-media-city,Media City,tram,2021-09,60.0,2,,monthly_total,implausible_in_source,Media City
 tram,tram-media-city,Media City,tram,2021-10,269.0,9,,monthly_total,implausible_in_source,Media City
 tram,tram-media-city,Media City,tram,2021-11,45.0,2,,monthly_total,implausible_in_source,Media City
-tram,tram-media-city,Media City,tram,2021-12,183.0,6,,monthly_total,implausible_in_source,Media City
+tram,tram-media-city,Media City,tram,2021-12,288.0,9,,monthly_total,implausible_in_source,Media City
 tram,tram-media-city,Media City,tram,2022-01,108.0,3,,monthly_total,implausible_in_source,Media City
 tram,tram-media-city,Media City,tram,2022-02,54.0,2,,monthly_total,implausible_in_source,Media City
 tram,tram-media-city,Media City,tram,2022-03,203.0,7,,monthly_total,implausible_in_source,Media City
@@ -6025,7 +6033,8 @@ tram,tram-media-city,Media City,tram,2026-07,1012.0,33,29.0,scaled_from_days,imp
 tram,tram-media-city,Media City,tram,2026-08,1178.0,38,26.0,scaled_from_days,implausible_in_source,Media City
 tram,tram-media-city,Media City,tram,2026-09,1344.0,45,27.0,scaled_from_days,implausible_in_source,Media City
 tram,tram-media-city,Media City,tram,2026-10,1318.0,42,30.0,scaled_from_days,implausible_in_source,Media City
-tram,tram-media-city,Media City,tram,2026-11,1334.0,44,15.0,scaled_from_days,implausible_in_source,Media City
+tram,tram-media-city,Media City,tram,2026-11,1256.0,42,20.0,scaled_from_days,implausible_in_source,Media City
+tram,tram-media-city,Media City,tram,2026-12,1135.0,37,16.0,scaled_from_days,implausible_in_source,Media City
 tram,tram-mina-seyahi,Mina Seyahi,tram,2018-01,46173.0,1489,,monthly_total,ok,Mina Seyahi
 tram,tram-mina-seyahi,Mina Seyahi,tram,2018-02,43210.0,1543,,monthly_total,ok,Mina Seyahi
 tram,tram-mina-seyahi,Mina Seyahi,tram,2018-03,45643.0,1472,,monthly_total,ok,Mina Seyahi
@@ -6073,7 +6082,7 @@ tram,tram-mina-seyahi,Mina Seyahi,tram,2021-08,4508.0,145,,monthly_total,implaus
 tram,tram-mina-seyahi,Mina Seyahi,tram,2021-09,546.0,18,,monthly_total,implausible_in_source,Mina Seyahi
 tram,tram-mina-seyahi,Mina Seyahi,tram,2021-10,1695.0,55,,monthly_total,implausible_in_source,Mina Seyahi
 tram,tram-mina-seyahi,Mina Seyahi,tram,2021-11,292.0,10,,monthly_total,implausible_in_source,Mina Seyahi
-tram,tram-mina-seyahi,Mina Seyahi,tram,2021-12,1135.0,37,,monthly_total,implausible_in_source,Mina Seyahi
+tram,tram-mina-seyahi,Mina Seyahi,tram,2021-12,2035.0,66,,monthly_total,implausible_in_source,Mina Seyahi
 tram,tram-mina-seyahi,Mina Seyahi,tram,2022-01,1324.0,43,,monthly_total,implausible_in_source,Mina Seyahi
 tram,tram-mina-seyahi,Mina Seyahi,tram,2022-02,328.0,12,,monthly_total,implausible_in_source,Mina Seyahi
 tram,tram-mina-seyahi,Mina Seyahi,tram,2022-03,1621.0,52,,monthly_total,implausible_in_source,Mina Seyahi
@@ -6122,7 +6131,8 @@ tram,tram-mina-seyahi,Mina Seyahi,tram,2026-07,8110.0,262,29.0,scaled_from_days,
 tram,tram-mina-seyahi,Mina Seyahi,tram,2026-08,7526.0,243,26.0,scaled_from_days,implausible_in_source,Mina Seyahi
 tram,tram-mina-seyahi,Mina Seyahi,tram,2026-09,8121.0,271,27.0,scaled_from_days,implausible_in_source,Mina Seyahi
 tram,tram-mina-seyahi,Mina Seyahi,tram,2026-10,9818.0,317,30.0,scaled_from_days,implausible_in_source,Mina Seyahi
-tram,tram-mina-seyahi,Mina Seyahi,tram,2026-11,9672.0,322,15.0,scaled_from_days,implausible_in_source,Mina Seyahi
+tram,tram-mina-seyahi,Mina Seyahi,tram,2026-11,9622.0,321,20.0,scaled_from_days,implausible_in_source,Mina Seyahi
+tram,tram-mina-seyahi,Mina Seyahi,tram,2026-12,9308.0,300,16.0,scaled_from_days,implausible_in_source,Mina Seyahi
 tram,tram-palm-jumeirah,Palm Jumeirah,tram,2018-01,48764.0,1573,,monthly_total,ok,Palm Jumeirah
 tram,tram-palm-jumeirah,Palm Jumeirah,tram,2018-02,45777.0,1635,,monthly_total,ok,Palm Jumeirah
 tram,tram-palm-jumeirah,Palm Jumeirah,tram,2018-03,46562.0,1502,,monthly_total,ok,Palm Jumeirah
@@ -6219,4 +6229,5 @@ tram,tram-palm-jumeirah,Palm Jumeirah,tram,2026-07,9229.0,298,29.0,scaled_from_d
 tram,tram-palm-jumeirah,Palm Jumeirah,tram,2026-08,8886.0,287,26.0,scaled_from_days,implausible_in_source,Palm Jumeirah
 tram,tram-palm-jumeirah,Palm Jumeirah,tram,2026-09,9670.0,322,27.0,scaled_from_days,implausible_in_source,Palm Jumeirah
 tram,tram-palm-jumeirah,Palm Jumeirah,tram,2026-10,11737.0,379,30.0,scaled_from_days,implausible_in_source,Palm Jumeirah
-tram,tram-palm-jumeirah,Palm Jumeirah,tram,2026-11,12478.0,416,15.0,scaled_from_days,implausible_in_source,Palm Jumeirah
+tram,tram-palm-jumeirah,Palm Jumeirah,tram,2026-11,11954.0,398,20.0,scaled_from_days,implausible_in_source,Palm Jumeirah
+tram,tram-palm-jumeirah,Palm Jumeirah,tram,2026-12,11168.0,360,16.0,scaled_from_days,implausible_in_source,Palm Jumeirah

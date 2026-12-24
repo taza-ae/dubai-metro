@@ -5,7 +5,7 @@
 | What | Publisher | Where | Used for |
 |---|---|---|---|
 | `metro_passengers_trips_by_station_monthly` (export of 28 Sep 2026) | Roads and Transport Authority (RTA) | Dubai Data portal, https://data.dubai/ | Metro ridership |
-| `tram_passengers_trips_by_station_monthly` (export of 22 Nov 2026) | RTA | Dubai Data portal | Tram ridership |
+| `tram_passengers_trips_by_station_monthly` (export of 22 Dec 2026) | RTA | Dubai Data portal | Tram ridership |
 | GTFS feed (feed dated 20 Nov 2026) | RTA | Dubai Data portal | Rail stop ids, platform positions, line shapes |
 
 All three are published under the Dubai Open Data Licence. Only the rail routes of the GTFS feed were read: four routes

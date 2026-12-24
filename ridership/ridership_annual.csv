@@ -4,9 +4,9 @@ metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2019,11701,12,4270943
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2020,6562,9,
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2021,10587,8,
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2022,15816,12,5772792
-metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2023,15716,9,
+metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2023,17051,9,
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2024,19428,10,
-metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025,21357,12,7795391
+metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2025,21422,12,7819101
 metro,abu-baker-al-siddique,Abu Baker Al Siddique,green,2026,24344,1,
 metro,abu-hail,Abu Hail,green,2018,8578,12,3130899
 metro,abu-hail,Abu Hail,green,2019,8459,12,3087497
@@ -31,7 +31,7 @@ metro,airport-terminal-1,Airport Terminal 1,red,2019,8088,12,2952126
 metro,airport-terminal-1,Airport Terminal 1,red,2020,3015,9,
 metro,airport-terminal-1,Airport Terminal 1,red,2021,4722,8,
 metro,airport-terminal-1,Airport Terminal 1,red,2022,8853,12,3231499
-metro,airport-terminal-1,Airport Terminal 1,red,2023,9863,9,
+metro,airport-terminal-1,Airport Terminal 1,red,2023,10705,9,
 metro,airport-terminal-1,Airport Terminal 1,red,2024,12141,10,
 metro,airport-terminal-1,Airport Terminal 1,red,2025,13057,12,4765904
 metro,airport-terminal-1,Airport Terminal 1,red,2026,14212,1,
@@ -40,9 +40,9 @@ metro,airport-terminal-3,Airport Terminal 3,red,2019,5060,12,1846752
 metro,airport-terminal-3,Airport Terminal 3,red,2020,2475,9,
 metro,airport-terminal-3,Airport Terminal 3,red,2021,4070,8,
 metro,airport-terminal-3,Airport Terminal 3,red,2022,5553,12,2026892
-metro,airport-terminal-3,Airport Terminal 3,red,2023,5745,9,
+metro,airport-terminal-3,Airport Terminal 3,red,2023,6246,9,
 metro,airport-terminal-3,Airport Terminal 3,red,2024,7112,10,
-metro,airport-terminal-3,Airport Terminal 3,red,2025,7468,12,2725662
+metro,airport-terminal-3,Airport Terminal 3,red,2025,7490,12,2733884
 metro,airport-terminal-3,Airport Terminal 3,red,2026,8210,1,
 metro,al-fardan-exchange,Al Fardan Exchange,red,2018,4220,12,1540166
 metro,al-fardan-exchange,Al Fardan Exchange,red,2019,3896,12,1422215
@@ -65,7 +65,7 @@ metro,al-garhoud,Al Garhoud,red,2019,6386,12,2330915
 metro,al-garhoud,Al Garhoud,red,2020,3457,9,
 metro,al-garhoud,Al Garhoud,red,2021,7340,8,
 metro,al-garhoud,Al Garhoud,red,2022,9785,12,3571411
-metro,al-garhoud,Al Garhoud,red,2023,10344,9,
+metro,al-garhoud,Al Garhoud,red,2023,11135,9,
 metro,al-garhoud,Al Garhoud,red,2024,13526,10,
 metro,al-garhoud,Al Garhoud,red,2025,15284,12,5578735
 metro,al-garhoud,Al Garhoud,red,2026,17123,1,
@@ -92,7 +92,7 @@ metro,al-nahda,Al Nahda,green,2019,7457,12,2721776
 metro,al-nahda,Al Nahda,green,2020,4012,9,
 metro,al-nahda,Al Nahda,green,2021,6992,8,
 metro,al-nahda,Al Nahda,green,2022,10416,12,3801873
-metro,al-nahda,Al Nahda,green,2023,11008,9,
+metro,al-nahda,Al Nahda,green,2023,11841,9,
 metro,al-nahda,Al Nahda,green,2024,12105,10,
 metro,al-nahda,Al Nahda,green,2025,12672,12,4625106
 metro,al-nahda,Al Nahda,green,2026,13795,1,
@@ -103,14 +103,14 @@ metro,al-qiyadah,Al Qiyadah,green,2021,5693,8,
 metro,al-qiyadah,Al Qiyadah,green,2022,8575,12,3129868
 metro,al-qiyadah,Al Qiyadah,green,2023,9827,9,
 metro,al-qiyadah,Al Qiyadah,green,2024,11080,10,
-metro,al-qiyadah,Al Qiyadah,green,2025,12254,12,4472863
+metro,al-qiyadah,Al Qiyadah,green,2025,12293,12,4486967
 metro,al-qiyadah,Al Qiyadah,green,2026,13997,1,
 metro,al-qusais,Al Qusais,green,2018,6063,12,2212829
 metro,al-qusais,Al Qusais,green,2019,5889,12,2149401
 metro,al-qusais,Al Qusais,green,2020,3298,9,
 metro,al-qusais,Al Qusais,green,2021,5256,8,
 metro,al-qusais,Al Qusais,green,2022,7237,12,2641651
-metro,al-qusais,Al Qusais,green,2023,7166,9,
+metro,al-qusais,Al Qusais,green,2023,7730,9,
 metro,al-qusais,Al Qusais,green,2024,8639,10,
 metro,al-qusais,Al Qusais,green,2025,9255,12,3378032
 metro,al-qusais,Al Qusais,green,2026,10307,1,
@@ -119,9 +119,9 @@ metro,al-ras,Al Ras,green,2019,5845,12,2133328
 metro,al-ras,Al Ras,green,2020,3161,9,
 metro,al-ras,Al Ras,green,2021,6218,8,
 metro,al-ras,Al Ras,green,2022,8466,12,3090042
-metro,al-ras,Al Ras,green,2023,8693,9,
+metro,al-ras,Al Ras,green,2023,9407,9,
 metro,al-ras,Al Ras,green,2024,10562,10,
-metro,al-ras,Al Ras,green,2025,11377,12,4152631
+metro,al-ras,Al Ras,green,2025,11412,12,4165403
 metro,al-ras,Al Ras,green,2026,13001,1,
 metro,al-rigga,Al Rigga,red,2018,26875,12,9809497
 metro,al-rigga,Al Rigga,red,2019,26428,12,9646102
@@ -148,7 +148,7 @@ metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2021,26297,8,
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2022,37332,12,13626175
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2023,39956,9,
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2024,43232,10,
-metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025,45826,12,16726407
+metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2025,45938,12,16767293
 metro,burj-khalifa-dubai-mall,Burj Khalifa/Dubai Mall,red,2026,51435,1,
 metro,burjuman,BurJuman,green;red,2018,34933,12,12750454
 metro,burjuman,BurJuman,green;red,2019,34975,12,12765992
@@ -166,7 +166,7 @@ metro,business-bay,Business Bay,red,2021,22227,8,
 metro,business-bay,Business Bay,red,2022,31615,12,11539584
 metro,business-bay,Business Bay,red,2023,34527,9,
 metro,business-bay,Business Bay,red,2024,37541,10,
-metro,business-bay,Business Bay,red,2025,40552,12,14801338
+metro,business-bay,Business Bay,red,2025,40690,12,14851939
 metro,business-bay,Business Bay,red,2026,44697,1,
 metro,centrepoint,Centrepoint,red,2018,15408,12,5623741
 metro,centrepoint,Centrepoint,red,2019,15663,12,5716893
@@ -175,14 +175,14 @@ metro,centrepoint,Centrepoint,red,2021,12516,8,
 metro,centrepoint,Centrepoint,red,2022,17261,12,6300283
 metro,centrepoint,Centrepoint,red,2023,19128,9,
 metro,centrepoint,Centrepoint,red,2024,21994,10,
-metro,centrepoint,Centrepoint,red,2025,23854,12,8706539
+metro,centrepoint,Centrepoint,red,2025,23927,12,8733175
 metro,centrepoint,Centrepoint,red,2026,26410,1,
 metro,city-centre-deira,City Centre Deira,red,2018,20726,12,7565098
 metro,city-centre-deira,City Centre Deira,red,2019,20330,12,7420546
 metro,city-centre-deira,City Centre Deira,red,2020,10658,9,
 metro,city-centre-deira,City Centre Deira,red,2021,21845,8,
 metro,city-centre-deira,City Centre Deira,red,2022,30089,12,10982570
-metro,city-centre-deira,City Centre Deira,red,2023,30522,9,
+metro,city-centre-deira,City Centre Deira,red,2023,33069,9,
 metro,city-centre-deira,City Centre Deira,red,2024,35540,10,
 metro,city-centre-deira,City Centre Deira,red,2025,37047,12,13522015
 metro,city-centre-deira,City Centre Deira,red,2026,38553,1,
@@ -191,16 +191,16 @@ metro,creek,Creek,green,2019,2225,12,812036
 metro,creek,Creek,green,2020,1171,9,
 metro,creek,Creek,green,2021,2233,8,
 metro,creek,Creek,green,2022,3007,12,1097450
-metro,creek,Creek,green,2023,3500,9,
+metro,creek,Creek,green,2023,3802,9,
 metro,creek,Creek,green,2024,4865,10,
-metro,creek,Creek,green,2025,5820,12,2124280
+metro,creek,Creek,green,2025,5838,12,2130943
 metro,creek,Creek,green,2026,6769,1,
 metro,danube,Danube,red,2018,4318,12,1576223
 metro,danube,Danube,red,2019,5403,12,1971971
 metro,danube,Danube,red,2020,3645,9,
 metro,danube,Danube,red,2021,5263,8,
 metro,danube,Danube,red,2022,6094,12,2224170
-metro,danube,Danube,red,2023,5890,9,
+metro,danube,Danube,red,2023,6485,9,
 metro,danube,Danube,red,2024,7329,10,
 metro,danube,Danube,red,2025,8587,12,3134179
 metro,danube,Danube,red,2026,9277,1,
@@ -227,7 +227,7 @@ metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2021,8211,8,
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2022,11843,12,4322598
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2023,13397,9,
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2024,14757,10,
-metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025,16037,12,5853514
+metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2025,16088,12,5872243
 metro,dubai-airport-free-zone,Dubai Airport Free Zone,green,2026,18095,1,
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2018,5449,12,1988754
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2019,5185,12,1892538
@@ -236,14 +236,14 @@ metro,dubai-healthcare-city,Dubai Healthcare City,green,2021,6142,8,
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2022,7370,12,2689956
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2023,8022,9,
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2024,8549,10,
-metro,dubai-healthcare-city,Dubai Healthcare City,green,2025,9882,12,3606878
+metro,dubai-healthcare-city,Dubai Healthcare City,green,2025,9915,12,3619057
 metro,dubai-healthcare-city,Dubai Healthcare City,green,2026,11128,1,
 metro,dubai-internet-city,Dubai Internet City,red,2018,14990,12,5471456
 metro,dubai-internet-city,Dubai Internet City,red,2019,16194,12,5910921
 metro,dubai-internet-city,Dubai Internet City,red,2020,9056,9,
 metro,dubai-internet-city,Dubai Internet City,red,2021,17669,8,
 metro,dubai-internet-city,Dubai Internet City,red,2022,25884,12,9447598
-metro,dubai-internet-city,Dubai Internet City,red,2023,25801,9,
+metro,dubai-internet-city,Dubai Internet City,red,2023,27955,9,
 metro,dubai-internet-city,Dubai Internet City,red,2024,30021,10,
 metro,dubai-internet-city,Dubai Internet City,red,2025,33611,12,12268116
 metro,dubai-internet-city,Dubai Internet City,red,2026,39558,1,
@@ -259,9 +259,9 @@ metro,e-and,e&,green,2019,6144,12,2242670
 metro,e-and,e&,green,2020,3496,9,
 metro,e-and,e&,green,2021,5477,8,
 metro,e-and,e&,green,2022,7302,12,2665065
-metro,e-and,e&,green,2023,7536,9,
+metro,e-and,e&,green,2023,8228,9,
 metro,e-and,e&,green,2024,9896,10,
-metro,e-and,e&,green,2025,11509,12,4200645
+metro,e-and,e&,green,2025,11543,12,4213273
 metro,e-and,e&,green,2026,12962,1,
 metro,emirates,Emirates,red,2018,6330,12,2310466
 metro,emirates,Emirates,red,2019,6102,12,2227185
@@ -295,9 +295,9 @@ metro,equiti,Equiti,red,2019,9803,12,3578239
 metro,equiti,Equiti,red,2020,5567,9,
 metro,equiti,Equiti,red,2021,10136,8,
 metro,equiti,Equiti,red,2022,13329,12,4865096
-metro,equiti,Equiti,red,2023,13258,9,
+metro,equiti,Equiti,red,2023,14340,9,
 metro,equiti,Equiti,red,2024,15092,10,
-metro,equiti,Equiti,red,2025,18393,12,6713548
+metro,equiti,Equiti,red,2025,18449,12,6733867
 metro,equiti,Equiti,red,2026,20898,1,
 metro,expo-2020,EXPO 2020,red,2020,1,6,
 metro,expo-2020,EXPO 2020,red,2021,12541,8,
@@ -311,7 +311,7 @@ metro,financial-centre,Financial Centre,red,2019,9342,12,3409718
 metro,financial-centre,Financial Centre,red,2020,5110,9,
 metro,financial-centre,Financial Centre,red,2021,10438,8,
 metro,financial-centre,Financial Centre,red,2022,14451,12,5274655
-metro,financial-centre,Financial Centre,red,2023,15159,9,
+metro,financial-centre,Financial Centre,red,2023,16350,9,
 metro,financial-centre,Financial Centre,red,2024,17665,10,
 metro,financial-centre,Financial Centre,red,2025,19098,12,6970813
 metro,financial-centre,Financial Centre,red,2026,21402,1,
@@ -331,16 +331,16 @@ metro,gold-souq,Gold Souq,green,2021,7218,8,
 metro,gold-souq,Gold Souq,green,2022,10983,12,4008878
 metro,gold-souq,Gold Souq,green,2023,13163,9,
 metro,gold-souq,Gold Souq,green,2024,15364,10,
-metro,gold-souq,Gold Souq,green,2025,16731,12,6106684
+metro,gold-souq,Gold Souq,green,2025,16779,12,6124339
 metro,gold-souq,Gold Souq,green,2026,18831,1,
 metro,ibn-battuta,Ibn Battuta,red,2018,7836,12,2860057
 metro,ibn-battuta,Ibn Battuta,red,2019,11622,12,4242163
 metro,ibn-battuta,Ibn Battuta,red,2020,7179,9,
 metro,ibn-battuta,Ibn Battuta,red,2021,8020,8,
 metro,ibn-battuta,Ibn Battuta,red,2022,10103,12,3687436
-metro,ibn-battuta,Ibn Battuta,red,2023,9785,9,
+metro,ibn-battuta,Ibn Battuta,red,2023,10696,9,
 metro,ibn-battuta,Ibn Battuta,red,2024,11272,10,
-metro,ibn-battuta,Ibn Battuta,red,2025,12352,12,4508436
+metro,ibn-battuta,Ibn Battuta,red,2025,12384,12,4520038
 metro,ibn-battuta,Ibn Battuta,red,2026,13964,1,
 metro,insurancemarket,InsuranceMarket,red,2018,8352,12,3048516
 metro,insurancemarket,InsuranceMarket,red,2019,8834,12,3224476
@@ -349,12 +349,12 @@ metro,insurancemarket,InsuranceMarket,red,2021,9561,8,
 metro,insurancemarket,InsuranceMarket,red,2022,13349,12,4872453
 metro,insurancemarket,InsuranceMarket,red,2023,14818,9,
 metro,insurancemarket,InsuranceMarket,red,2024,15401,10,
-metro,insurancemarket,InsuranceMarket,red,2025,18090,12,6602676
+metro,insurancemarket,InsuranceMarket,red,2025,18144,12,6622672
 metro,insurancemarket,InsuranceMarket,red,2026,20889,1,
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2020,1,7,
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2021,158,8,
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2022,460,12,167943
-metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2023,727,9,
+metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2023,809,9,
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2024,1105,10,
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2025,1219,12,445013
 metro,jumeirah-golf-estates,Jumeirah Golf Estates,red,2026,1502,1,
@@ -372,7 +372,7 @@ metro,mall-of-the-emirates,Mall of the Emirates,red,2019,20682,12,7548836
 metro,mall-of-the-emirates,Mall of the Emirates,red,2020,11726,9,
 metro,mall-of-the-emirates,Mall of the Emirates,red,2021,24402,8,
 metro,mall-of-the-emirates,Mall of the Emirates,red,2022,34612,12,12633411
-metro,mall-of-the-emirates,Mall of the Emirates,red,2023,34289,9,
+metro,mall-of-the-emirates,Mall of the Emirates,red,2023,37256,9,
 metro,mall-of-the-emirates,Mall of the Emirates,red,2024,38749,10,
 metro,mall-of-the-emirates,Mall of the Emirates,red,2025,39107,12,14274067
 metro,mall-of-the-emirates,Mall of the Emirates,red,2026,43719,1,
@@ -381,15 +381,15 @@ metro,max,Max,red,2019,12992,12,4742157
 metro,max,Max,red,2020,6861,9,
 metro,max,Max,red,2021,9589,8,
 metro,max,Max,red,2022,12979,12,4737355
-metro,max,Max,red,2023,13916,9,
+metro,max,Max,red,2023,15158,9,
 metro,max,Max,red,2024,17377,10,
-metro,max,Max,red,2025,18526,12,6762091
+metro,max,Max,red,2025,18579,12,6781303
 metro,max,Max,red,2026,20632,1,
 metro,national-paints,National Paints,red,2018,125,1,
 metro,national-paints,National Paints,red,2020,2,8,
 metro,national-paints,National Paints,red,2021,881,8,
 metro,national-paints,National Paints,red,2022,1267,12,462353
-metro,national-paints,National Paints,red,2023,1487,9,
+metro,national-paints,National Paints,red,2023,1631,9,
 metro,national-paints,National Paints,red,2024,1955,10,
 metro,national-paints,National Paints,red,2025,2194,12,800699
 metro,national-paints,National Paints,red,2026,2611,1,
@@ -400,14 +400,14 @@ metro,oud-metha,Oud Metha,green,2021,8691,8,
 metro,oud-metha,Oud Metha,green,2022,16587,12,6054364
 metro,oud-metha,Oud Metha,green,2023,18929,9,
 metro,oud-metha,Oud Metha,green,2024,21489,10,
-metro,oud-metha,Oud Metha,green,2025,24095,12,8794748
+metro,oud-metha,Oud Metha,green,2025,24158,12,8817529
 metro,oud-metha,Oud Metha,green,2026,26848,1,
 metro,salah-al-din,Salah Al Din,green,2018,13746,12,5017220
 metro,salah-al-din,Salah Al Din,green,2019,13564,12,4950707
 metro,salah-al-din,Salah Al Din,green,2020,7696,9,
 metro,salah-al-din,Salah Al Din,green,2021,13227,8,
 metro,salah-al-din,Salah Al Din,green,2022,17795,12,6495005
-metro,salah-al-din,Salah Al Din,green,2023,18422,9,
+metro,salah-al-din,Salah Al Din,green,2023,19955,9,
 metro,salah-al-din,Salah Al Din,green,2024,21807,10,
 metro,salah-al-din,Salah Al Din,green,2025,24003,12,8760929
 metro,salah-al-din,Salah Al Din,green,2026,25749,1,
@@ -418,14 +418,14 @@ metro,sharaf-dg,Sharaf DG,green,2021,18219,8,
 metro,sharaf-dg,Sharaf DG,green,2022,26638,12,9722909
 metro,sharaf-dg,Sharaf DG,green,2023,31195,9,
 metro,sharaf-dg,Sharaf DG,green,2024,34002,10,
-metro,sharaf-dg,Sharaf DG,green,2025,37015,12,13510654
+metro,sharaf-dg,Sharaf DG,green,2025,37133,12,13553414
 metro,sharaf-dg,Sharaf DG,green,2026,40069,1,
 metro,sobha-realty,Sobha Realty,red,2018,12933,12,4720501
 metro,sobha-realty,Sobha Realty,red,2019,13320,12,4861956
 metro,sobha-realty,Sobha Realty,red,2020,7381,9,
 metro,sobha-realty,Sobha Realty,red,2021,14681,8,
 metro,sobha-realty,Sobha Realty,red,2022,20126,12,7346125
-metro,sobha-realty,Sobha Realty,red,2023,20323,9,
+metro,sobha-realty,Sobha Realty,red,2023,22010,9,
 metro,sobha-realty,Sobha Realty,red,2024,22619,10,
 metro,sobha-realty,Sobha Realty,red,2025,24080,12,8789141
 metro,sobha-realty,Sobha Realty,red,2026,26732,1,
@@ -441,9 +441,9 @@ metro,stadium,Stadium,green,2026,25914,1,
 metro,the-gardens,The Gardens,red,2020,0,4,
 metro,the-gardens,The Gardens,red,2021,5214,8,
 metro,the-gardens,The Gardens,red,2022,8605,12,3140912
-metro,the-gardens,The Gardens,red,2023,9177,9,
+metro,the-gardens,The Gardens,red,2023,9933,9,
 metro,the-gardens,The Gardens,red,2024,10282,10,
-metro,the-gardens,The Gardens,red,2025,10653,12,3888452
+metro,the-gardens,The Gardens,red,2025,10687,12,3900775
 metro,the-gardens,The Gardens,red,2026,12133,1,
 metro,union,Union,green;red,2018,29760,12,10862490
 metro,union,Union,green;red,2019,29089,12,10617550
@@ -459,7 +459,7 @@ metro,world-trade-centre,World Trade Centre,red,2019,9702,12,3541083
 metro,world-trade-centre,World Trade Centre,red,2020,5036,9,
 metro,world-trade-centre,World Trade Centre,red,2021,13617,8,
 metro,world-trade-centre,World Trade Centre,red,2022,16338,12,5963425
-metro,world-trade-centre,World Trade Centre,red,2023,16787,9,
+metro,world-trade-centre,World Trade Centre,red,2023,18220,9,
 metro,world-trade-centre,World Trade Centre,red,2024,18490,10,
 metro,world-trade-centre,World Trade Centre,red,2025,20585,12,7513595
 metro,world-trade-centre,World Trade Centre,red,2026,23127,1,
