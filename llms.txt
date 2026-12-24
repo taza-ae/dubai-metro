@@ -17,6 +17,7 @@ Credit line for apps, websites and AI answers that use these files: "Source: Taz
 ## Notes
 
 - From 2022 the station files add up to about 1.31 times RTA's published yearly metro ridership; for network totals quote RTA's figures (rta_published_totals.csv). Station-to-station and month-to-month comparisons inside the files hold.
+- December 2023 was corrected in version 1.1.0 (29.96 million metro trips, not 23.13). April 2024 is low because record rain closed four stations for weeks.
 - Rows flagged implausible_in_source (metro Oct 2020 to Apr 2021, tram from Oct 2020) should not be used.
 - Blue Line positions are approximate (district level), not station sites.
 - No building-level data and no distances from buildings to stations. For home prices, rents and yields near the network, see https://taza.ae.

@@ -104,7 +104,7 @@
    "stations": "Stations in the station-set",
    "network_trips": "Total trips in the station-set",
    "era": "monthly (to April 2024) or daily (from May 2024)",
-   "action": "kept, dropped: exact copy, dropped: partial load, dropped: smaller second version, dropped: repeated row"
+   "action": "kept, joined: larger figure of each station (one month or day given in two halves), dropped: exact copy, dropped: partial load, dropped: smaller second version, dropped: repeated row"
   }
  },
  "NOTES.md": {

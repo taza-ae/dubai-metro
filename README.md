@@ -6,7 +6,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319056.svg)](https://doi.org/10.5281/zenodo.25319056)
 
-Open data on Dubai's rail network in two parts:
+Dubai Metro ridership data by station and month as CSV and Parquet, and the map of the network (stations, lines, opening
+dates, old names) as GeoJSON. For anyone who studies, maps or writes about the Dubai Metro and Tram. Two parts:
 
 - **network/**: every metro and tram line and station as GeoJSON and CSV, with the date each one first carried passengers and every name it has had. The network is traced from 2009 to the **Blue Line** planned for 2029.
 - **ridership/**: trips at each metro and tram station, month by month, from January 2018. The figures come from the Roads and Transport Authority (RTA) files on the Dubai Data portal, after the duplicate and partial loads in those files were removed.
@@ -48,15 +49,15 @@ Trips a day at the busiest stations, as counted in the RTA station files (averag
 |---|---:|---:|---:|
 | BurJuman | 34,975 | 48,503 | 66,087 |
 | Union | 29,089 | 36,534 | 46,834 |
-| Burj Khalifa/Dubai Mall | 21,616 | 37,332 | 45,826 |
+| Burj Khalifa/Dubai Mall | 21,616 | 37,332 | 45,938 |
 | Al Rigga | 26,428 | 31,934 | 44,558 |
-| Business Bay | 19,145 | 31,615 | 40,552 |
+| Business Bay | 19,145 | 31,615 | 40,690 |
 | Mall of the Emirates | 20,682 | 34,612 | 39,107 |
 
 **Read this before quoting totals.**
 
 - For 2018 and 2019, the station files add up to RTA's published yearly ridership almost exactly: 204.4 million and 203.0 million.
-- From 2022 they add up to about **1.31 times** RTA's published figure: 294.9 million against 225.1 million in 2022, and 386.0 million against 294.7 million in 2025.
+- From 2022 they add up to about **1.31 times** RTA's published figure: 294.9 million against 225.1 million in 2022, and 386.4 million against 294.7 million in 2025.
 - The station ranking differs from RTA's yearly press release as well.
 - The portal does not say what changed in its count. Use these files to compare stations and months. For network totals, quote RTA's published numbers, which are listed with their sources in [`ridership/rta_published_totals.csv`](ridership/rta_published_totals.csv).
 
@@ -68,8 +69,10 @@ The full story of the source files is in [`ridership/NOTES.md`](ridership/NOTES.
   - Some days are missing.
   - The cleaned table keeps each day once and estimates the month from the days present.
   - It says how many days each month stands on, and gives no monthly total for a month with fewer than 15 good days.
+- **December 2023 came in two halves.** The source gives the month twice, and in each version part of the stations hold only a third of it. The cleaned table keeps the larger figure of each station.
+- **April 2024 is low and right.** Record rain on 16 April closed four stations for weeks.
 - **Metro, October 2020 to April 2021:** the source figures fall 70–95% while trains ran. They are kept but flagged `implausible_in_source`.
-- **Tram since October 2020:** the source figures are a small fraction of RTA's published tram ridership (for example 432 thousand against 5.34 million in 2021). They are kept but flagged `implausible_in_source`.
+- **Tram since October 2020:** the source figures are a small fraction of RTA's published tram ridership (for example 438 thousand against 5.34 million in 2021). They are kept but flagged `implausible_in_source`.
 - **Missing months:** the source has no metro figures for September to November 2023.
 
 ## What is in the files
@@ -80,10 +83,10 @@ The full story of the source files is in [`ridership/NOTES.md`](ridership/NOTES.
 | [`network/lines.geojson`](network/lines.geojson) | 66 | A section of line between two neighbouring stations, with its first day of service. The two Blue Line routes are drawn as schematics with `status: planned` |
 | [`network/station_names.csv`](network/station_names.csv) | 100 | One name of one station, with the dates it was in use and a source |
 | [`network/events.csv`](network/events.csv) | 101 | A dated event: a station opened or was renamed, or a Blue Line milestone. Each has a source and a confidence level |
-| [`ridership/ridership_monthly.csv`](ridership/ridership_monthly.csv) and [`.parquet`](ridership/ridership_monthly.parquet) | 6,221 | Trips at one station in one month (metro January 2018 to August 2026, tram January 2018 to November 2026), with the method, the days observed and a quality flag |
+| [`ridership/ridership_monthly.csv`](ridership/ridership_monthly.csv) and [`.parquet`](ridership/ridership_monthly.parquet) | 6,232 | Trips at one station in one month (metro January 2018 to August 2026, tram January 2018 to December 2026), with the method, the days observed and a quality flag |
 | [`ridership/ridership_annual.csv`](ridership/ridership_annual.csv) | 497 | A station in a year: average trips a day over the usable months, and the year's total when all 12 months are usable |
 | [`ridership/rta_published_totals.csv`](ridership/rta_published_totals.csv) | 16 | RTA's published yearly ridership for the metro and the tram, 2018–2025, beside the sum of the station files |
-| [`ridership/loads_audit.csv`](ridership/loads_audit.csv) | 1,502 | Every load in the two source files, and whether it was kept or why it was dropped |
+| [`ridership/loads_audit.csv`](ridership/loads_audit.csv) | 1,529 | Every load in the two source files, and whether it was kept or why it was dropped |
 
 The columns are described in [`DATA-DICTIONARY.md`](DATA-DICTIONARY.md) and the sources in [`SOURCES.md`](SOURCES.md).
 

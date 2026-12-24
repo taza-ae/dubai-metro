@@ -63,6 +63,8 @@ ridership to the stations. Coordinates are WGS 84.
 - For the early years the station files add up to RTA's published yearly ridership almost exactly; in later years they
   add up to about 1.3 times RTA's figure, and the portal does not say what changed. Use these files to compare stations
   and months. For network totals, quote RTA's published numbers in `rta_published_totals.csv`.
+- December 2023 came from the source in two halves, each cut off at part of the stations; the table keeps the larger
+  figure of each station. April 2024 is low because record rain closed four stations for weeks.
 - In the later part of the source, the "monthly" file holds single days labelled only with their month. The cleaned
   table keeps each day once, estimates the month from the days present, says how many days it stands on, and gives no
   total for a month with fewer than 15 good days.

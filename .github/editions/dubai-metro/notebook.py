@@ -17,7 +17,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 pd.set_option("display.width", 160)
-RELEASE = "v1.0.0"
+RELEASE = "v1.1.0"
 
 
 def table(folder, name):
