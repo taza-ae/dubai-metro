@@ -229,10 +229,10 @@ about the city. Found a wrong date, a missing rename or a new Blue Line fact?
   the metro as it grew
 - [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
   by year
+- [Dubai road tolls and parking](https://github.com/taza-ae/dubai-salik-parkin): Salik tolls and public parking
+  tariffs as data, each with its source, with a calculator
 - [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
   and Arabic, sent to one id
-- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
-  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
 - [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [areas and buildings of Dubai](https://taza.ae/dubai/) ·
