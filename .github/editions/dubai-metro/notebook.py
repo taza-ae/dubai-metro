@@ -5,7 +5,7 @@
 # Roads and Transport Authority (RTA) files on the Dubai Data portal, cleaned by [Taza](https://taza.ae/) of the
 # duplicate and partial loads in those files. Every monthly figure carries a `quality` flag: use `ok` and `estimated`.
 #
-# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+# [Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 #
 # GitHub: [taza-ae/dubai-metro](https://github.com/taza-ae/dubai-metro) ·
 # Home prices and rents near any station, building by building: [taza.ae](https://taza.ae/)
