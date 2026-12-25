@@ -12,8 +12,7 @@ dates, old names) as GeoJSON. For anyone who studies, maps or writes about the D
 - **network/**: every metro and tram line and station as GeoJSON and CSV, with the date each one first carried passengers and every name it has had. The network is traced from 2009 to the **Blue Line** planned for 2029.
 - **ridership/**: trips at each metro and tram station, month by month, from January 2018. The figures come from the Roads and Transport Authority (RTA) files on the Dubai Data portal, after the duplicate and partial loads in those files were removed.
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-metro&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
-about the city.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-metro&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [stations.geojson](network/stations.geojson) · [lines.geojson](network/lines.geojson) · [events.csv](network/events.csv) · [ridership_monthly.csv](ridership/ridership_monthly.csv) · [ridership_annual.csv](ridership/ridership_annual.csv) · [How the ridership was cleaned](ridership/NOTES.md) · [Data dictionary](DATA-DICTIONARY.md) · [How to credit](#how-to-credit)
 
@@ -191,6 +190,12 @@ A short machine-readable summary is in [`llms.txt`](llms.txt).
 - The maps in `img/` are drawn over coastline and water from © OpenStreetMap contributors (via OpenMapTiles). No OpenStreetMap data is in the data files.
 - Editions and corrections are listed in [`CHANGELOG.md`](CHANGELOG.md).
 - Found a wrong date, a missing rename or a new Blue Line fact? [Open an issue](https://github.com/taza-ae/dubai-metro/issues/new) or write to info@taza.ae.
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-metro&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-metro&utm_content=about)**
 
 ## More open data from Taza
 
